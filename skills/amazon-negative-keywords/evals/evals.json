@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "prompt": "Which keywords should I negative out for my glass kettle on Amazon US?",
+    "expected_output": "Should read the autocomplete and the search results of the candidates, should deliver the report blocks with the tiered negatives and the match type of each, should protect the category term and the own brand terms, and should say that the search term report settles the spend.",
+    "assertions": [
+      "Reads the autocomplete and the search results of the candidates",
+      "Gives the negative list with the tier, the match type, the reason and the campaign",
+      "Protects the category term and the own brand terms",
+      "Says that the search term report settles the spend"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Our discovery campaign is burning money on terms that do not convert.",
+    "expected_output": "Should read the candidate terms, should classify the negatives against the search term report the seller supplies, should propose the negatives with the match type and the campaign, and should give the three week prioritisation.",
+    "assertions": [
+      "Reads the candidate terms",
+      "Proposes the negatives that fit a discovery campaign",
+      "Names the match type and the campaign beside each term",
+      "Gives the three week prioritisation and what the search term report has to confirm"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search"
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "prompt": "My listing only has 3 photos. What else should I shoot for Amazon US?",
+    "expected_output": "Should read the listing and the competitor set, should give the gap and the target, should deliver the recommended image set and the briefs with the order and the job of each shot, and should send the reader to the Seller Central rules before the shoot.",
+    "assertions": [
+      "Reads the listing and the competitor set",
+      "Gives the gap and the target with the seven step priority",
+      "Delivers the image set and the briefs with the job of each shot",
+      "Names the main image compliance rules and where to verify them"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the Amazon search"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Write the image brief for a studio shooting our new kettle.",
+    "expected_output": "Should read the listing, should give the shot types with the job of each, should name the rules to check in Seller Central, should choose one of the four production routes, and should give the budget structure with the lines to price.",
+    "assertions": [
+      "Reads the listing",
+      "Gives the shot types with the job of each",
+      "Names the rules to check in Seller Central",
+      "Chooses the production route and gives the budget lines"
+    ],
+    "files": [],
+    "reads": [
+      "the product read"
+    ]
+  }
+]

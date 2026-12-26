@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "prompt": "Monitor these three competitor ASINs on Amazon US and tell me what changed since last week.",
+    "expected_output": "Should read the current state of the three ASINs in one call, should compare it with the stored read, should deliver the four blocks of the report with the pricing intelligence, the inventory and availability, the performance metrics and the market opportunities, should name both read dates, and should say that without the stored read no comparison is possible.",
+    "assertions": [
+      "Reads the current state of every ASIN of the list and states the read date",
+      "Compares against the stored read and names both dates",
+      "Delivers the pricing intelligence with the alert status of each row, and the inventory and the performance blocks",
+      "Delivers the market opportunities with the price gap, the inventory opportunity and the feature gap",
+      "Names the four alerts",
+      "Does not state a price or rank history the seller did not store"
+    ],
+    "files": [],
+    "reads": [
+      "the summary read",
+      "the product read",
+      "the stored snapshots"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Track the top competitors in the portable blender category and alert me on price drops over 10 per cent.",
+    "expected_output": "Should read the search page of the term for the competitor set, should read the state of every ASIN, should deliver the four report blocks with the alert status of each row, and should state the alert thresholds of the upstream.",
+    "assertions": [
+      "Reads the search page of the term and names the competitor set",
+      "Reads the state of every ASIN of the set with the summary read",
+      "Delivers the four blocks of the report",
+      "States the alert thresholds, with the price drop over 10 per cent in 7 days"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the summary read"
+    ]
+  }
+]

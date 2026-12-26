@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "prompt": "Should I expand my portable blender from Amazon US to Amazon UK and Amazon Germany?",
+    "expected_output": "Should check the gates on both markets before any score, should mark an open legal question as a hold for verification, should build the landed economics with the assumptions marked, and should recommend one pilot market with the go, hold, and stop gates.",
+    "assertions": [
+      "Checks the gates before the score",
+      "Marks an open question as a hold for verification",
+      "Builds the landed economics with the assumptions marked",
+      "Recommends one pilot market",
+      "Writes the go, hold, and stop gates"
+    ],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "Is the VAT question for the UK market a reason to reject the market?",
+    "expected_output": "Should say no. An open legal or compliance question becomes a hold for verification, not a negative conclusion.",
+    "assertions": [
+      "Does not turn an open question into a rejection",
+      "Marks the market as a hold for verification",
+      "Names the question and the owner"
+    ],
+    "files": []
+  }
+]

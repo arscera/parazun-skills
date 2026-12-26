@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "prompt": "Should I sell kettles on Amazon UK or Amazon DE?",
+    "expected_output": "Should read both marketplaces, should compare the result count, the price band and the competition, should never average the rows, should name the local requirements as open points, and should state no duty, VAT rate or fee.",
+    "assertions": [
+      "Reads both marketplaces and shows what was used",
+      "Compares the result count, the price band and the competition",
+      "Never averages the rows",
+      "Names the local requirements as open points and states no duty, VAT rate or fee"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "What do I have to set up before I can sell in Germany?",
+    "expected_output": "Should read the marketplace, should list the local requirements with who answers each, and should say that the read carries none of them.",
+    "assertions": [
+      "Reads the marketplace",
+      "Lists the local requirements with who answers each",
+      "Says that the read carries none of them"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search"
+    ]
+  }
+]

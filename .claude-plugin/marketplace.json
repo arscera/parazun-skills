@@ -1,0 +1,19 @@
+{
+  "name": "parazun-skills",
+  "owner": {
+    "name": "Arscera LLC",
+    "url": "https://parazun.com"
+  },
+  "metadata": {
+    "description": "Amazon agent skills for AI agents: keyword research, listing optimization and compliance, PPC and Amazon Ads, Buy Box and pricing, reviews and reputation, product research for sellers, FBA inbound and inventory, cross-border selling, and Amazon Associates product research and content creation",
+    "version": "1.0.0",
+    "repository": "https://github.com/arscera/amazon-skills-research"
+  },
+  "plugins": [
+    {
+      "name": "parazun-skills",
+      "description": "Amazon agent skills for AI agents: keyword research, listing optimization and compliance, PPC and Amazon Ads, Buy Box and pricing, reviews and reputation, product research for sellers, FBA inbound and inventory, cross-border selling, and Amazon Associates product research and content creation. Every skill is a real third party workflow, restructured to a common architecture and pointed at the Parazun Amazon Data API for the marketplace read.",
+      "source": "./"
+    }
+  ]
+}

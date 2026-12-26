@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "prompt": "Audit my Amazon listing B08N5WRWN and tell me what is wrong with it.",
+    "expected_output": "Should read the live listing and the description it prints, should find the competitors with the web search and read their listings, should score the eight dimensions out of 100 with a reason for each and say that the A+ dimension is unscored unless the seller supplies the presence, should report the keyword coverage before and after, and should write the optimised copy in the language of the marketplace. Should not invent a product fact.",
+    "assertions": [
+      "Reads the live listing, and the description the command prints",
+      "Finds the competitors with the web search and reads their listings",
+      "Scores the eight dimensions out of 100 with the reason for each",
+      "Says the A+ content dimension is unscored when the seller supplies no presence",
+      "Reports the keyword coverage as a percentage and a count, before and after",
+      "Writes the optimised title, bullets, description, and backend terms",
+      "Writes the whole answer in the language of the marketplace",
+      "Does not invent a product fact"
+    ],
+    "reads": [
+      "the product read",
+      "the web search"
+    ],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "Write a new Amazon listing for a 20 oz portable blender for protein shakes. Here are the specs: stainless steel blades, six blades, USB-C charging, BPA free Tritan jar.",
+    "expected_output": "Should ask the remaining questions in one grouped message, should map the head term to the title and the feature terms to the bullets, should write the four blocks in the language of the marketplace, and should report the coverage with its band and the missing terms listed.",
+    "assertions": [
+      "Asks the remaining questions in one message",
+      "Maps the head term to the title and the feature terms to the bullets",
+      "Writes the title, the bullets, the description, and the backend terms",
+      "Reports the keyword coverage with its band and the missing terms",
+      "Writes the whole answer in the language of the marketplace",
+      "Keeps the supplied facts and marks the unknown ones as MISSING"
+    ],
+    "files": []
+  }
+]

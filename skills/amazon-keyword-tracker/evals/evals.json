@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "prompt": "Where does B0YOURPRODUCT rank for 'glass kettle' on Amazon US?",
+    "expected_output": "Should read the search page and give the position of the tracked ASIN or name the tracked ASIN as missing, should give the result count of the term, should report the sponsored flag, should classify the alert level against the thresholds, and should say that no movement is reported without the stored read.",
+    "assertions": [
+      "Reads the search page and gives the position of the tracked ASIN, or names the tracked ASIN as missing",
+      "Gives the result count of the term beside the position or beside the missing ASIN",
+      "Reports the sponsored flag",
+      "Names the alert level or says it needs the stored read",
+      "Says that no movement is reported without the stored read"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the stored snapshots"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Track my keyword positions and tell me what moved this week.",
+    "expected_output": "Should read the positions of every tracked term, should compare with the stored read and name both dates, should deliver the dashboard blocks with the priority table and the alert level of each keyword, should classify the changes against the three alert tiers, and should name what to store for the next read.",
+    "assertions": [
+      "Reads the positions of every tracked term",
+      "Compares with the stored read and names both dates",
+      "Delivers the priority keyword table with the alert level of each row",
+      "Classifies the change against the three alert tiers",
+      "Names what to store for the next read"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the stored snapshots"
+    ]
+  }
+]

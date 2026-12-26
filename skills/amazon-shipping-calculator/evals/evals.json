@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "prompt": "What does it cost me to store and ship this 3 kg product on Amazon US?",
+    "expected_output": "Should read the listing for the measurements, should compute the storage volume and the monthly storage, should name the season beside the storage rate, should place the unit in a size tier, and should name the self-fulfilment costs the read cannot price.",
+    "assertions": [
+      "Reads the listing for the measurements",
+      "Computes the dimensional weight, the billable weight and the size tier",
+      "Computes the storage volume and the monthly storage and names the season",
+      "Names the self-fulfilment costs and the rates the seller has to supply"
+    ],
+    "files": [],
+    "reads": [
+      "the product read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Is it cheaper to fulfil my 3 kg orders myself?",
+    "expected_output": "Should read the measurements, should give both routes with their lines, should name the lines the seller has to price, and should not state a rate the seller did not supply.",
+    "assertions": [
+      "Reads the measurements",
+      "Gives both routes with their lines",
+      "Names the three lines the seller has to price",
+      "Does not state a rate the seller did not supply"
+    ],
+    "files": [],
+    "reads": [
+      "the product read"
+    ]
+  }
+]

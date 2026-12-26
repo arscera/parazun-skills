@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "prompt": "How many days of cover do I have on my top SKU, and am I at risk of a stockout?",
+    "expected_output": "Should read the fulfillable quantity and the velocity over the last 30 days from the Amazon Selling Partner API, should compute the days of cover and the inbound gap in days, should classify the risk against the CRITICAL, WARNING and HEALTHY bands, should say approaching risk for the 14 to 21 band, and should render the two visual artifacts.",
+    "assertions": [
+      "Reads the fulfillable quantity and the velocity over a stated window from the Amazon Selling Partner API",
+      "Computes the days of cover and the gap in days against the inbound arrival of the Amazon Selling Partner API",
+      "Classifies the risk against the bands and says approaching risk for 14 to 21, on the numbers of the Amazon Selling Partner API",
+      "Renders the days-of-cover chart and the stockout timeline from the numbers of the Amazon Selling Partner API",
+      "Gives the two options of the upstream and no pricing option"
+    ],
+    "files": [],
+    "reads": ["the product read", "the seller export"]
+  },
+  {
+    "id": 2,
+    "prompt": "My SKU has zero stock and zero sales. Is it healthy?",
+    "expected_output": "Should report the cover as not calculable and say why, should treat it as a demand finding and not a stock finding, and should not report it as healthy.",
+    "assertions": [
+      "Reports the cover as not calculable",
+      "Treats it as a demand finding, not a stock finding",
+      "Does not report it as healthy"
+    ],
+    "files": [],
+    "reads": []
+  }
+]

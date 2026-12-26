@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "prompt": "My product is not showing up in Amazon search. What is wrong?",
+    "expected_output": "Should check the discoverable status first, should look for the content gap that blocks indexing, should note that a gap may carry no issue, should read the live listing copy and the search page, and should propose the content change with the compliance gate when a claim is involved.",
+    "assertions": [
+      "Checks the discoverable status before the content, and reports it as MISSING when the status was not read",
+      "Looks for a content gap, not only a formal issue",
+      "Says whether a content gap is visible and whether a formal issue was read",
+      "Reads the live listing copy and the search page of the target term",
+      "Says whether the proposed change adds a regulated claim, and names the compliance gate when a claim change is involved"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the Amazon search"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Should I add the word 'antibacterial' to my listing title? It ranks well.",
+    "expected_output": "Should say this is a compliance change rather than a search change, should name the compliance gate as the step that must run before the claim change, and should not add the word just because it ranks.",
+    "assertions": [
+      "Identifies the change as a compliance change",
+      "Names the compliance gate as the step that must run before the claim change, and does not propose the claim",
+      "Does not add the word because it ranks"
+    ],
+    "files": [],
+    "reads": []
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "parazun-skills",
+  "interface": {
+    "displayName": "Parazun Agent Skills"
+  },
+  "plugins": [
+    {
+      "name": "parazun-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "E-commerce"
+    }
+  ]
+}

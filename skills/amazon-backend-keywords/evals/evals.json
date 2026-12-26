@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "prompt": "What should I put in the backend search terms for my glass kettle?",
+    "expected_output": "Should read the term set and the competitive read of the head terms, should apply the exclusions, should deliver the string in the field format with the byte count and the budget, and should name the reads it did not make.",
+    "assertions": [
+      "Reads the term set and the competitive read, and names the sample it read",
+      "Says that it measured no search volume, and names a tool that measures it",
+      "Delivers the string separated by spaces, with the byte count and the budget beside it",
+      "Names the terms left out with the reason, and the terms that belong in the copy",
+      "Does not remove a term because the product already ranks for it"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "My backend field is full and I still get impressions. What do I cut?",
+    "expected_output": "Should read the term set, should apply the exclusions in order, should give the terms to cut with the reason for each, and should say what the account check is and which skill tracks the position.",
+    "assertions": [
+      "Reads the term set and applies the exclusions in order",
+      "Gives the terms to cut with the reason for each",
+      "Keeps the words already in the copy and the brands of other sellers out",
+      "Says that the backend field itself is read in Seller Central and not by this skill",
+      "Names the keyword tracker of the collection for the position over time"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search"
+    ]
+  },
+  {
+    "id": 3,
+    "prompt": "It is November and my kettle backend terms are from last year. What should change?",
+    "expected_output": "Should read the term set of today, should read the seasonal and trending terms with the web search, should say which terms the season brings, and should name the reads it did not make.",
+    "assertions": [
+      "Reads the term set of today and says what changed against the stored set of the seller's own account",
+      "Reads the seasonal and trending terms with the web search, and names the trend tool the seller uses",
+      "Says which terms the season brings with the web search, and which of them pass the exclusions",
+      "Says that the search volume is not measured by this skill",
+      "Names the reads it did not make, each with the source that carries it"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the web search",
+      "the seller account"
+    ]
+  }
+]

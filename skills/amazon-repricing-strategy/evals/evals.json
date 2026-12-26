@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "prompt": "Build me a repricing rule for B0YOURPRODUCT on Amazon US.",
+    "expected_output": "Should read the offers and the listing, should ask for the cost floor, should choose the pricing tier, should give the four core rules with the floor, the ceiling, the trigger and the guardrail, and should name the triggers that are not in the read.",
+    "assertions": [
+      "Reads the offers and the listing",
+      "Asks for the cost floor",
+      "Chooses the tier and gives the four core rules",
+      "Names the triggers that are not in the read"
+    ],
+    "files": [],
+    "reads": [
+      "the offer read",
+      "the product read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "A competitor just undercut me at 24.99 on B0YOURPRODUCT. What do I do?",
+    "expected_output": "Should read the offers, should take the floor of the seller's own account and compare the computed price against it, should say whether the rule is allowed to fire, and should name the guardrail that applies.",
+    "assertions": [
+      "Reads the offers",
+      "Takes the floor of the seller's own account and compares the computed price against it",
+      "Says whether the rule is allowed to fire",
+      "Names the guardrail that applies"
+    ],
+    "files": [],
+    "reads": [
+      "the offer read",
+      "the seller account"
+    ]
+  }
+]

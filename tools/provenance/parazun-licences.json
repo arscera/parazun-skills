@@ -1,0 +1,493 @@
+{
+  "note": "The licence of every skill that can take the Parazun API and is not in the collection yet. The licence is the licence of the source repository. The standard MIT grant is compared line by line, so a licence with a clause of its own shows it.",
+  "repos": {
+    "buluslan/amazon-listing-doctor": {
+      "spdx": "MIT",
+      "license_name": "MIT License",
+      "file": "LICENSE",
+      "default_branch": "main",
+      "api_license_size": 1072,
+      "state": "read from the clone",
+      "sha256": "6b1fe5fd00f1c127a6b1347ca6569edce607e1bf49ae6c08c6e4136487f75dbd",
+      "size": 1072,
+      "copyright": "Copyright (c) 2026 Buluu@新西楼",
+      "is_the_standard_mit_grant": true,
+      "extra_clauses": [],
+      "title": "MIT License"
+    },
+    "clawic/skills": {
+      "spdx": "MIT",
+      "license_name": "MIT License",
+      "file": "LICENSE",
+      "default_branch": "main",
+      "api_license_size": 1071,
+      "state": "read from the clone",
+      "sha256": "5e2ec01df2d06488687a1593db3694d86fafa97e08cacce6024612a211c33afc",
+      "size": 1071,
+      "copyright": "Copyright (c) 2026 Ivan G. Davila",
+      "is_the_standard_mit_grant": true,
+      "extra_clauses": [],
+      "title": "MIT License"
+    },
+    "luotwo/BSC-Amazon-Rufus-Cosmo": {
+      "spdx": "MIT",
+      "license_name": "MIT License",
+      "file": "LICENSE",
+      "default_branch": "main",
+      "api_license_size": 1056,
+      "state": "read from the clone",
+      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+      "size": 1056,
+      "copyright": "Copyright (c) 2026",
+      "is_the_standard_mit_grant": true,
+      "extra_clauses": [],
+      "title": "MIT License"
+    },
+    "nexscope-ai/Amazon-Skills": {
+      "spdx": "MIT",
+      "license_name": "MIT License",
+      "file": "LICENSE",
+      "default_branch": "main",
+      "api_license_size": 1067,
+      "state": "read from the clone",
+      "sha256": "ea4c0fa8d65010101a252d82ac6ac399a5000dcaaa5d6bc116383b6f5488bfbf",
+      "size": 1067,
+      "copyright": "Copyright (c) 2026 Nexscope AI",
+      "is_the_standard_mit_grant": true,
+      "extra_clauses": [],
+      "title": "MIT License"
+    },
+    "nexscope-ai/eCommerce-Skills": {
+      "spdx": "MIT",
+      "license_name": "MIT License",
+      "file": "LICENSE",
+      "default_branch": "main",
+      "api_license_size": 1067,
+      "state": "read from the clone",
+      "sha256": "ea4c0fa8d65010101a252d82ac6ac399a5000dcaaa5d6bc116383b6f5488bfbf",
+      "size": 1067,
+      "copyright": "Copyright (c) 2026 Nexscope AI",
+      "is_the_standard_mit_grant": true,
+      "extra_clauses": [],
+      "title": "MIT License"
+    },
+    "samansalari/Amazon-UK-EU-Skillset": {
+      "spdx": "MIT",
+      "license_name": "MIT License",
+      "file": "LICENSE",
+      "default_branch": "main",
+      "api_license_size": 1069,
+      "state": "read from the clone",
+      "sha256": "4e56cd8214c20a47ebe1f4292eddd5559d26f4877306a96be4382ad0d8d2a11c",
+      "size": 1069,
+      "copyright": "Copyright (c) 2026 Saman Salari",
+      "is_the_standard_mit_grant": true,
+      "extra_clauses": [],
+      "title": "MIT License"
+    }
+  },
+  "skills": {
+    "nexscope-ai/eCommerce-Skills|brand-protection/brand-protection-amazon": {
+      "verdict": "A",
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillpath": "brand-protection/brand-protection-amazon",
+      "licence": "MIT",
+      "files": 3,
+      "bytes": 41118,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "e8b8522a030a9100342e917ecf2c4b7c10b906718d58723e8f1c5932b8f43411"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-competitor-analysis": {
+      "verdict": "A",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-competitor-analysis",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 5022,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "bea0b32f603273c9d84f38a89f224dec51e72d0a1611270bc190a8b416b7fec9"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-niche-finder": {
+      "verdict": "A",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-niche-finder",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 13132,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "2f5704a92922d7a7c9b66c1ea67b4d4133ff958fc8d8c80fb4b8b1a7624a8965"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-sales-estimator": {
+      "verdict": "A",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-sales-estimator",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 10245,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "81f26e1d4bc002164c9453c72c4729881a41c9b219d0bf6af4961c018777910c"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-trending-products": {
+      "verdict": "A",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-trending-products",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 9152,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "5473d20f98365163b44e4de2fdc5b96962bf019fed063b4cb2eafea64a6a6048"
+    },
+    "nexscope-ai/eCommerce-Skills|product-differentiation/product-differentiation-amazon": {
+      "verdict": "A",
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillpath": "product-differentiation/product-differentiation-amazon",
+      "licence": "MIT",
+      "files": 2,
+      "bytes": 35193,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "95874f8d90952f9f7af0bd55d2038f1a33a30d832150cabccbd0bd65154b5b13"
+    },
+    "nexscope-ai/eCommerce-Skills|review-checker/amazon-review-checker": {
+      "verdict": "A",
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillpath": "review-checker/amazon-review-checker",
+      "licence": "MIT",
+      "files": 4,
+      "bytes": 56148,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "31f9d556505c94189e3b562931a6f09aeb070fbd7df40b96380ab48d18cee51a"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-competitor-monitoring": {
+      "verdict": "A",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-competitor-monitoring",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 6540,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "b08688bc341ec1c0dd1d0fb299dc78bccd1568200252303c8a0a8108d8404555"
+    },
+    "buluslan/amazon-listing-doctor|.": {
+      "verdict": "B",
+      "repo": "buluslan/amazon-listing-doctor",
+      "skillpath": ".",
+      "licence": "MIT",
+      "files": 42,
+      "bytes": 324988,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [
+        "LICENSE"
+      ],
+      "frontmatter_licence": [
+        "license: MIT"
+      ],
+      "licence_mentions": [
+        {
+          "file": "LICENSE",
+          "line": 1,
+          "text": "MIT License"
+        },
+        {
+          "file": "README.md",
+          "line": 15,
+          "text": "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)"
+        },
+        {
+          "file": "README_EN.md",
+          "line": 14,
+          "text": "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)"
+        },
+        {
+          "file": "SKILL.md",
+          "line": 8,
+          "text": "license: MIT"
+        }
+      ],
+      "skill_md_sha256": "42a065b08e5390cba708914188df9049af72aefe8490282b6d8c836c05888ba6"
+    },
+    "clawic/skills|skills/amazon": {
+      "verdict": "B",
+      "repo": "clawic/skills",
+      "skillpath": "skills/amazon",
+      "licence": "MIT",
+      "files": 8,
+      "bytes": 18442,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [
+        {
+          "file": "legal.md",
+          "line": 8,
+          "text": "- Scraping at scale without API license"
+        }
+      ],
+      "skill_md_sha256": "a4b0a74fbd812e487231d956d1c5befbcfa3fae171ab7384dbf6ffaef9a60146"
+    },
+    "luotwo/BSC-Amazon-Rufus-Cosmo|.": {
+      "verdict": "B",
+      "repo": "luotwo/BSC-Amazon-Rufus-Cosmo",
+      "skillpath": ".",
+      "licence": "MIT",
+      "files": 7,
+      "bytes": 20768,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [
+        "LICENSE"
+      ],
+      "frontmatter_licence": [],
+      "licence_mentions": [
+        {
+          "file": "LICENSE",
+          "line": 1,
+          "text": "MIT License"
+        }
+      ],
+      "skill_md_sha256": "76244d584f23e1f44560a391539e4460d29cc61a3b55b43b3cd3041d7ef2ba57"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-search-optimization": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-search-optimization",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 18125,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "b0fe82840b0148157836375f2d28040b4c77623d70e25006f80996bcd118a331"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-fba-prep": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-fba-prep",
+      "licence": "MIT",
+      "files": 2,
+      "bytes": 11526,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "06ddf515e69731769a2ea22a5331c329f0f5c8cfb4a793ea5737676b3da358e2"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-backend-keywords": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-backend-keywords",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 19860,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "2f0d02ac076c017a29eb3983798cd57d207dbe81f9f485de07a9971acf2dc68d"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-keyword-tracker": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-keyword-tracker",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 20184,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [
+        {
+          "file": "SKILL.md",
+          "line": 49,
+          "text": "- Advanced keyword performance correlation with business metrics and revenue attribution"
+        }
+      ],
+      "skill_md_sha256": "7e5aead6ce58b19e496af8d146910b5963069c58ed4bb48928be77991e6a1bde"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-negative-keywords": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-negative-keywords",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 19289,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "32e18c39f6ad4d35d511a8d7a0419c6e7cfd11df9831d2123ae664f23420def6"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-rank-tracker": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-rank-tracker",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 20675,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "73ba816c698a375be2856053c65deda8fcdac78348de753652d9ae29521fc03d"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-fba-calculator": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-fba-calculator",
+      "licence": "MIT",
+      "files": 2,
+      "bytes": 25254,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "463f2899831dc816f85b45b7133a5d0f569142611904f00e3ce0a8562287cbe6"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-shipping-calculator": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-shipping-calculator",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 17235,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "bab904d3d46880d8ff66b0fc869bb868630f32bd4cd84d72024acb6b2cc3ae33"
+    },
+    "nexscope-ai/eCommerce-Skills|profit-margin-calculator/profit-margin-calculator-amazon": {
+      "verdict": "B",
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillpath": "profit-margin-calculator/profit-margin-calculator-amazon",
+      "licence": "MIT",
+      "files": 2,
+      "bytes": 25740,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "f4386322b573b5cfd1a8b250734400f07c1ce6b7d73482640a964fe5a0706e29"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-repricing-strategy": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-repricing-strategy",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 15838,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "9a8216c543ee3ac4e9d1dca1c0d7f32d3f527e21c6113f8adb604403eb9a188c"
+    },
+    "samansalari/Amazon-UK-EU-Skillset|amazon": {
+      "verdict": "B",
+      "repo": "samansalari/Amazon-UK-EU-Skillset",
+      "skillpath": "amazon",
+      "licence": "MIT",
+      "files": 34,
+      "bytes": 206119,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [
+        {
+          "file": "amazon-skills/amz-ads/GUIDE.md",
+          "line": 81,
+          "text": "alongside ads; limited because it mixes attribution windows, seasonality and price changes,"
+        },
+        {
+          "file": "amazon-skills/amz-sourcing/GUIDE.md",
+          "line": 40,
+          "text": "- Legal entity name on the business licence matches the bank account beneficiary and the contract party."
+        },
+        {
+          "file": "amazon-skills/amz-sourcing/assets/quotation-comparison.csv",
+          "line": 3,
+          "text": "Legal entity (as on licence),,,,"
+        },
+        {
+          "file": "amazon-skills/amz-sourcing/assets/supplier-enquiry.md",
+          "line": 26,
+          "text": "1. Company legal name as on your business licence, and whether you manufacture this product"
+        }
+      ],
+      "skill_md_sha256": "740c47484714d95b303fed825559bdec7833f2bb85fc3a73fb55023e3945fde6"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-product-photography": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-product-photography",
+      "licence": "MIT",
+      "files": 2,
+      "bytes": 12986,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "e2ebbf4863f329bdc021289c63a6ab3364f50663a04b19ecdf95216913550ec3"
+    },
+    "nexscope-ai/Amazon-Skills|amazon-deal-finder": {
+      "verdict": "B",
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-deal-finder",
+      "licence": "MIT",
+      "files": 1,
+      "bytes": 17842,
+      "binary_files": 0,
+      "binary_bytes": 0,
+      "own_licence_files": [],
+      "frontmatter_licence": [],
+      "licence_mentions": [],
+      "skill_md_sha256": "a7bf4672984d5974f9caa478b49e407bc68dcbbb2e14a7289edd5504f575c90a"
+    }
+  }
+}

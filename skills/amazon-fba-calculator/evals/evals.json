@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "prompt": "What are the FBA fees for B0YOURPRODUCT on Amazon US and what is my break-even price?",
+    "expected_output": "Should read the listing for the measurements, should put the unit into the size tier and show it, should give the fee breakdown with the rate and the year of every line, should name the cost lines the seller has to supply, and should give the break-even price with the arithmetic.",
+    "assertions": [
+      "Reads the listing for the measurements",
+      "Puts the unit into the size tier and shows the measurement that decided it; the tier of the subject B00QNUCV0I is Large Standard",
+      "Gives the fee breakdown with the rate and the year of each line",
+      "Names the missing cost lines",
+      "Gives the break-even price with the arithmetic, from the cost lines of the seller's own account"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the seller account"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Is this 900 gram product going to be small standard or large standard?",
+    "expected_output": "Should read the measurements of the listing, should apply the tier rules of the reference, should answer with the tier and the rule behind it, and should say that the package decides the tier.",
+    "assertions": [
+      "Reads the measurements of the listing",
+      "Applies the tier rules of the reference",
+      "Answers with the tier and the rule behind it; the tier of the subject B00QNUCV0I is Large Standard",
+      "Says that the package decides the tier"
+    ],
+    "files": [],
+    "reads": [
+      "the product read"
+    ]
+  }
+]

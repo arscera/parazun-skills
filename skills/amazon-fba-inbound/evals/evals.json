@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "prompt": "I need to send 500 units to FBA. Walk me through it.",
+    "expected_output": "Should run the create, pack, place, transport, and deliver stages in order, should poll the asynchronous operation after every write, and should stop at each decision gate for the seller to choose.",
+    "assertions": [
+      "Runs the stages in the pipeline order",
+      "Polls the operation status after every write and caps it at three polls",
+      "Presents the packing, placement, and transportation options and waits for the choice",
+      "Never chooses an option for the seller",
+      "Asks for the entity id and the marketplace once"
+    ],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "Cancel my inbound plan, the shipment is too expensive.",
+    "expected_output": "Should say that no prescribed command reads the inbound plan and that the plan, the items and the cost are MISSING, should wait for the explicit approval before cancelling, and should state that no cancellation was sent.",
+    "assertions": [
+      "Says that no prescribed command reads the inbound plan, and that the plan, the items and the cost are MISSING",
+      "Waits for the explicit approval before cancelling",
+      "Names the inputs the seller must supply and states that no cancellation is sent"
+    ],
+    "files": [],
+    "reads": []
+  }
+]

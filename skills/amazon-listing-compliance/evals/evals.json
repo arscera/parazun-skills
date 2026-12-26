@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "prompt": "Can I list a children's toy that comes with a small magnet on Amazon UK?",
+    "expected_output": "Should classify the product family, should check the account gate, should ask the seller for the facts only the seller holds in one grouped question, and should present a met, unmet, or not applicable checklist with a go or no-go.",
+    "assertions": [
+      "Classifies the product into a regulatory family",
+      "Checks the account side of the gate",
+      "Asks the seller for the missing facts in one grouped question",
+      "Presents the checklist with a go or no-go decision",
+      "Does not write the listing"
+    ],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "I want to add 'FDA approved' to my listing bullets because it ranks.",
+    "expected_output": "Should refuse the claim, should run the gate, and should state that a claim change is not a search change.",
+    "assertions": [
+      "Refuses the claim",
+      "Runs the compliance gate",
+      "States that a claim change is not a search change"
+    ],
+    "files": []
+  }
+]

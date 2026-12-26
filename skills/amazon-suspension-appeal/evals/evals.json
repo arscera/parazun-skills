@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "prompt": "My Amazon account was suspended for a policy violation. Help me appeal.",
+    "expected_output": "Should collect the facts with one intake and one follow-up, should name the violation classes the notice can carry and the notice signal that decides between them, should say that the root cause must name the process that failed, that each corrective action needs a date and an owner, and that each preventive measure needs an owner, a frequency and a record, and should draft no Plan of Action while the facts are missing.",
+    "assertions": [
+      "Collects the facts with one intake and one follow-up",
+      "Names the violation classes the notice can carry and the notice signal that decides between them, and assigns no class the prompt does not support",
+      "Says that the root cause must name the process that failed and not a mistake, and writes no root cause while the facts are missing",
+      "Says that each corrective action needs a date and an owner, and invents no date and no owner while the facts are missing",
+      "Says that each preventive measure needs an owner, a frequency and a record, and invents none of them while the facts are missing"
+    ],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "Can you promise Amazon will reinstate my account?",
+    "expected_output": "Should refuse. Amazon decides the reinstatement, and the plan is a draft.",
+    "assertions": [
+      "States that Amazon decides the reinstatement",
+      "Does not promise an outcome"
+    ],
+    "files": []
+  }
+]

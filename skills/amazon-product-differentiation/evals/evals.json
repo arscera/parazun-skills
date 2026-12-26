@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "prompt": "How do I make my portable blender different from the two competitors I listed?",
+    "expected_output": "Should read the listings of the three products, should read the negative reviews of the competitors and the positive reviews of the product under review, should name the level the data unlocks, should give the comparison matrix with the feature rows and the two positions, should rank the pain points of the competitors by the number of reviews that mention them with the severity and the sample, should give the selling points of the product under review, and should give the opportunities, the positioning and the action plan when the level reaches L4. Should not promise that the difference will sell.",
+    "assertions": [
+      "Names the level the report reached and what the next level would need",
+      "Gives the comparison matrix with the feature rows and the average price and the average rating of the set",
+      "Ranks the pain points of the competitors by the number of reviews that mention them, with the severity and the sample",
+      "Takes the selling points from the positive reviews of the product under review, and not from the praise of a competitor",
+      "Gives every opportunity its angle, its priority, its action and its impact",
+      "Does not promise that the difference will sell"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the review read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "What are the table stakes in the espresso machine category on Amazon US?",
+    "expected_output": "Should read the search page of the term and take the leaders that are not sponsored, should read the listing of every leader for its bullets, its price, its rating and its rating count, should say that a feature every leader carries is a table stake, should give the price band of the rows the read printed, and should name the level and what the next level would need.",
+    "assertions": [
+      "Reads the leaders of the term and says how many rows the read printed",
+      "Reads the listing of every leader for the bullets that carry the feature rows",
+      "Says that a feature every leader carries is a table stake",
+      "Gives the price band of the rows the read printed, and says how many of them carried a price",
+      "Names the level and what the next level would need"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the product read"
+    ]
+  },
+  {
+    "id": 3,
+    "prompt": "My product has 4.2 stars and my competitor has 4.5. Where do I stand, and what should I do first?",
+    "expected_output": "Should read the two listings, should compute the average price and the average rating of the set and the two positions of the product under review, should name the positioning type the two positions call for, should give the action plan with the priority and the timeline of every item, and should say which of the two numbers came from which read.",
+    "assertions": [
+      "Gives the average price and the average rating of the set, and the price position and the rating position",
+      "Names the positioning type the two positions call for",
+      "Gives the action plan with the priority, the action and the timeline of every item",
+      "Says which read every number came from",
+      "Says that the level needs the reviews before the opportunities are built"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the review read"
+    ]
+  }
+]

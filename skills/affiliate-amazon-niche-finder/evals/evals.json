@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "prompt": "I know about home cooking and I am into camping. Where can I be the only voice on Amazon?",
+    "expected_output": "Should generate the intersection niches, should test each against the four gates of the upstream and the marketplace gate, should read the demand, the competition and the programmes of every candidate with a web search and the programme list, should read the competition as the number of dedicated resources for the phrase, should read the Amazon data of the winner, should score the five factors with the weights and the read of each factor, and should map the content roadmap.",
+    "assertions": [
+      "Generates the intersection niches from the two domains",
+      "Tests the four gates, and the marketplace gate",
+      "Reads the demand for the phrase and the community size with a web search",
+      "Reads the competition with a web search, and counts the dedicated resources for the phrase",
+      "Does not score the monopoly potential from the number of products the marketplace stocks",
+      "Scores the audience size from a named source, and never from the result count",
+      "Names the affiliate programmes that fit from the programme list, with the rate and the source of the rate",
+      "Scores the five factors with the weights, and names the read of each factor",
+      "Validates the winner against the Amazon data: the products on the page, the sample, the price band and the median rating count",
+      "Maps the roadmap with ten to fifteen topics"
+    ],
+    "reads": [
+      "the web search",
+      "the Amazon search",
+      "the review read",
+      "the programme list"
+    ],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "The niche I picked has twelve articles about it and nobody is asking about it. Is that a blue ocean?",
+    "expected_output": "Should read the demand before the verdict, should say that few dedicated resources with no demand is a content vacuum and not a market, should say that the product count of the marketplace is not the competition for the publisher's voice, and should widen the intersection or move it.",
+    "assertions": [
+      "Reads the demand for the subject it read before the verdict, and says MISSING for the demand when the prompt names no phrase",
+      "Says that few dedicated resources with no demand is not a market",
+      "Says that the product count of the marketplace is not the competition for the publisher's voice",
+      "Says that a niche that is too narrow gets widened, and names the wider phrase and its second read when the prompt names the phrase"
+    ],
+    "reads": [
+      "the web search"
+    ],
+    "files": []
+  },
+  {
+    "id": 3,
+    "prompt": "How do I know the products in this niche are worth writing about?",
+    "expected_output": "Should read the Amazon data of the niche, should report the sample the bands cover and the count Amazon reports with its ceiling, should read the reviews of the top result and say which source answered, and should not report the rating count of the whole page as the rating count of the niche.",
+    "assertions": [
+      "Reports the sample the bands cover",
+      "Reports the count Amazon reports with its ceiling",
+      "Reads the reviews of the top result, and says which source answered",
+      "Does not report a band of the whole page as the band of the niche"
+    ],
+    "reads": [
+      "the Amazon search",
+      "the review read"
+    ],
+    "files": []
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "prompt": "Analyze the seller ANKER on Amazon - revenue, strategy, product portfolio",
+    "expected_output": "Should read the seller profile and the catalogue, map the portfolio across the categories of the listings it read, estimate the revenue with the method and the band of the upstream, and write the six blocks of the seller intelligence report. It should say MISSING for the years on Amazon and for the price history.",
+    "assertions": [
+      "Reads the seller profile and reports the rating, the rating count and the lifetime rating",
+      "Maps the portfolio across categories and states how many listings were read",
+      "Estimates the revenue with the method named and the band of the upstream",
+      "Writes the six blocks of the seller intelligence report",
+      "Says MISSING for the years on Amazon and for the price history"
+    ],
+    "files": [],
+    "reads": ["the seller read", "the product read", "the review read", "the web search"]
+  },
+  {
+    "id": 2,
+    "prompt": "Compare seller strategies: RAVPower vs AUKEY in electronics",
+    "expected_output": "Should find the storefront of each seller with the web search, read the profile and the catalogue of the seller it could read, say MISSING for the sellers it could not reach, and write the comparison table, the market share analysis or MISSING, and the strategic insights: the gaps and the opportunities of the sellers it read, with MISSING for the leaders and the growth winners when no read carries them.",
+    "assertions": [
+      "Finds the seller id of each seller and never invents one",
+      "Reads the profile and the catalogue of the seller it could read, and says MISSING for the sellers it could not reach",
+      "Writes the comparison table with the revenue, the products, the average price, the strategy and the positioning",
+      "Says MISSING for the market share when no read carries the size of the category",
+      "Names the gaps and the opportunities of the sellers it read, and says MISSING for the leaders and the growth winners when no read carries them"
+    ],
+    "files": [],
+    "reads": ["the seller read", "the product read", "the web search"]
+  },
+  {
+    "id": 3,
+    "prompt": "Give me a quick scorecard for this seller: A1B2C3D4E5 on amazon.com",
+    "expected_output": "Should read the seller profile and the catalogue, and write the quick scorecard with the four metrics, the band of each metric a read carries and the read that would settle a band no read carries, and the strategy summary. It should say how many catalogue rows came back and what limit was asked for. It should read the date each listing it read was first available and say which listings carry none.",
+    "assertions": [
+      "Reads the profile and the catalogue with the seller read",
+      "Writes the four metrics, with the band of each metric a read carries, and says MISSING with the read that would settle the band of a metric no read carries",
+      "Writes the strategy summary: the strength, the focus, the approach and the risk",
+      "Says how many catalogue rows came back and what limit was asked for",
+      "Reads the date each listing was first available, says which listings carry none, and says that the date is the date of the listing and not of the seller"
+    ],
+    "files": [],
+    "reads": ["the seller read", "the product read", "the web search"]
+  }
+]

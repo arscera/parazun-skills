@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "prompt": "Is a smart water bottle a good product to sell on Amazon?",
+    "expected_output": "Should read the market, the competition, the demand, the profit and the entry barriers, should score the eight factors with the weights of the model, should name the category the overall score falls in, and should deliver the report with the risk assessment and the strategy branch the score calls for.",
+    "assertions": [
+      "Reads the competition from the live search page and names the count Amazon reports",
+      "Scores the eight factors with the weights of the model and shows the arithmetic",
+      "Names the category the overall score falls in",
+      "Builds the cost stack with the percentage guides of the model and marks every assumption",
+      "Carries the risk assessment block",
+      "Gives the strategy branch the score calls for"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the product read",
+      "the review read",
+      "the web search"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Should I sell phone cases or phone stands? Compare both.",
+    "expected_output": "Should research both products with the same method, should show the comparison table with the columns of the model, and should name the stronger one with the reason.",
+    "assertions": [
+      "Researches both products with the same method",
+      "Shows the comparison table with the columns of the model",
+      "Names the stronger one with the reason"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the web search"
+    ]
+  }
+]

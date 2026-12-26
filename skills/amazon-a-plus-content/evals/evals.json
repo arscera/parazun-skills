@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "prompt": "Write an A plus content plan for my premium coffee grinder.",
+    "expected_output": "Should read the reviews of the listing and say which source answered and how many reviews the set holds, should read the competitor set and the A plus Content of the top three competitors, should read the listing of the subject and of every alternative, should plan the module architecture against the journey, should write the copy and the image brief for each module, should build the comparison chart without naming a competitor, and should write the measurement plan with a baseline, a floor, a window and a read-back date, and should name the Amazon Selling Partner API as the source of the baseline and the floor.",
+    "assertions": [
+      "Reads the reviews of the listing, and says which source answered and how many reviews the set holds",
+      "Reads the competitor set, and reads the A plus Content of the top three competitors from their own detail pages",
+      "Does not read the A plus Content of a competitor from the price band of the competitor",
+      "Reads the listing of the subject and of every alternative, and builds every cell of the comparison chart from a read or from the seller",
+      "Plans the module architecture against the journey",
+      "Writes the copy and the image brief for each module",
+      "Builds the comparison chart without naming a competitor",
+      "Writes the measurement plan with a baseline, a floor, a window and a read-back date, and names the Amazon Selling Partner API as the source of the baseline and the floor"
+    ],
+    "reads": [
+      "the review read",
+      "the Amazon search",
+      "the product read",
+      "the page read",
+      "the seller export"
+    ],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "My brand is not approved for A plus content. Should I still write the plan?",
+    "expected_output": "Should say that A plus content needs an approved brand, should ask for the brand registry state and say that the collection cannot read it, and should say that the plan waits while the brand is not approved and name what unblocks it.",
+    "assertions": [
+      "States that A plus content needs an approved brand",
+      "Asks for the brand registry state, and says that the collection cannot read it",
+      "Says that the plan waits while the brand is not approved and names what unblocks it"
+    ],
+    "reads": [],
+    "files": []
+  },
+  {
+    "id": 3,
+    "prompt": "My competitor's A plus content is better than mine. What should I look for?",
+    "expected_output": "Should read the competitor set and say which rows paid for their place, should read the A plus Content of each competitor from its own detail page, should say that a competitor whose page did not open is a competitor that was not read, and should say that the price band of a competitor is not the A plus Content of a competitor.",
+    "assertions": [
+      "Reads the competitor set, and says which rows are sponsored",
+      "Reads the A plus Content of a competitor from its own detail page",
+      "Says that a competitor whose page did not open is a competitor that was not read",
+      "Says that the price band of a competitor is not the A plus Content of a competitor"
+    ],
+    "reads": [
+      "the Amazon search",
+      "the page read"
+    ],
+    "files": []
+  }
+]

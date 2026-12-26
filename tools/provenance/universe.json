@@ -1,0 +1,750 @@
+{
+  "universe": [
+    {
+      "repo": "Affitor/affiliate-skills",
+      "skillpath": "skills/blog/listicle-generator",
+      "name": "listicle-generator",
+      "desc": "Write \"Top N best...\" listicle articles for affiliate marketing with mini-reviews, pricing, pros/cons, and CTAs per entry. Triggers on: \"write a best of list\", \"top 10 [category] tools\", \"best [product category] article\", \"roundup post\", \"listicle about [category]\", \"write a top tools article\", \"best [N] alternatives to [product]\", \"product roundup\", \"write a tools comparison list\", \"best software for [use case]\", \"top picks for [category]\".",
+      "shipped_as": "affiliate-amazon-listicle",
+      "target_customer": "Amazon Associates publishers and content teams"
+    },
+    {
+      "repo": "Affitor/affiliate-skills",
+      "skillpath": "skills/meta/compliance-checker",
+      "name": "compliance-checker",
+      "desc": "Check affiliate content for FTC compliance and platform rules. Triggers on: \"check my content for compliance\", \"FTC disclosure check\", \"is this legal\", \"review for compliance\", \"check affiliate disclosure\", \"am I FTC compliant\", \"audit my content\", \"compliance review\", \"legal check\", \"platform rules check\", \"check before publishing\", \"disclosure audit\", \"review my ad copy\".",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "Affitor/affiliate-skills",
+      "skillpath": "skills/research/monopoly-niche-finder",
+      "name": "monopoly-niche-finder",
+      "desc": "Find intersection niches where you're the ONLY voice. Thiel's \"competition is for losers\" lens. Triggers on: \"find my monopoly niche\", \"blue ocean niche\", \"unique niche\", \"niche intersection\", \"where am I the only one\", \"zero competition niche\", \"untapped niche\", \"category of one\", \"Thiel monopoly\", \"dominate a niche\", \"niche nobody else covers\", \"cross two domains\", \"find a niche with no competition\", \"monopoly positioning\", \"unique angle for affiliate\".",
+      "shipped_as": "affiliate-amazon-niche-finder",
+      "target_customer": "Amazon Associates publishers and content teams"
+    },
+    {
+      "repo": "AgriciDaniel/claude-ads",
+      "skillpath": "skills/ads-amazon",
+      "name": "ads-amazon",
+      "desc": "Audit Amazon Ads profiles, regions, Sponsored Products, Sponsored Brands, Sponsored Display, DSP, portfolios, targeting, search terms, retail readiness, creative, budgets, ACOS, TACOS, reporting, and policy. Use for Amazon Ads, sponsored ads, Amazon PPC, ACOS, TACOS, ASIN advertising, Amazon DSP, or retail-media optimization.",
+      "shipped_as": "amazon-ads-audit",
+      "target_customer": "Amazon advertising agencies and retail media teams"
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/fba-inbound-management",
+      "name": "fba-inbound-management",
+      "desc": "Guides a seller end-to-end through sending inventory to Amazon's fulfillment network: creating an inbound plan, packing, placement, transportation, delivery windows, and shipment confirmation — plus status checks, modifications, and cancellation. Drives the sequential CREATE→PACK→PLACE→TRANSPORT→DELIVER→SHIP pipeline, polls async operations to completion, and pauses at every decision gate for the seller's choice. Triggers on: send inventory to Amazon, create inbound plan, ship to FBA, inbound shipment status, cancel inbound plan, add tracking, FNSKU labels, prep requirements, schedule FC drop-off. Do NOT use for: stockout / replenishment forecasting (use stockout-prevention), listing issues, advertising, or orders.",
+      "shipped_as": "amazon-fba-inbound",
+      "target_customer": "FBA private label brands and Amazon 3P seller operations"
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/finance-month-end-closer",
+      "name": "finance-month-end-closer",
+      "desc": "Closes and reconciles a seller's completed Amazon month: it retrieves the monthly activity, the settlements overlapping the month, the balances carried across month boundaries, and the payout statuses, then walks the seller through an Amazon-activity reconciliation, a payout receipt check (seller supplies bank deposits — there is no bank integration), and an accountant-ready summary. Read-and-explain only: it posts no entries, changes no accounting records, and never files, submits, pays, or moves money. Triggers on: close the books for last month, help me close January/last month, month-end close, reconcile last month, do my Amazon numbers reconcile, have I received all my payouts, give me my month-end summary for my accountant. Do NOT use for: filing/submitting taxes/VAT/GST or any regulated report, paying or moving money, changing prices/listings/inventory, accessing the seller's bank account, or the current in-progress month.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/invite-secondary-users",
+      "name": "invite-secondary-users",
+      "desc": "Helps the account owner, an administrator, or a permissions manager of a Seller Central account invite their secondary users to use the Selling Partner plugin. Runs right after the Amazon Selling Partner Connector connector is connected: it confirms the person can grant agent access, asks whether they want to invite secondary users, then walks them through Manage Your Permissions -> Manage Agents, where they enable the agent for the account and choose which secondary users may authorize it. When the skill runs in Amazon Quick, it adds one extra step — inviting that user as a collaborator in the Quick account. Triggers on: invite users, add a secondary user, manage agents, grant agent access, \"let my team use the plugin\", onboard my team, give access to another user. Do NOT use for: setting up your own account/marketplace (established by the connect flow), taking selling actions, or User Permissions unrelated to AI agents.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/listing-buyability",
+      "name": "listing-buyability",
+      "desc": "Diagnoses why a seller's listing isn't buyable and relays the specific reason plus the next step. Checks the three things that make a listing buyable — a complete product, a valid purchasable offer, and available inventory — then fixes the offer (preview → approve) or routes inventory elsewhere. Triggers on: not buyable, can't be purchased, \"why can't customers buy this\", no buy box, listing inactive, missing price / offer. Do NOT use for: search/discoverability (use listing-searchability), fixing reported listing issues (use listing-issues), or inventory replenishment (use stockout-prevention).",
+      "shipped_as": "amazon-listing-buyability",
+      "target_customer": "Amazon 3P sellers and marketplace operations teams"
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/listing-compliance",
+      "name": "listing-compliance",
+      "desc": "Pre-flight compliance gate before any listing write. Identifies which Amazon listing and regulatory requirements (FDA, EPA, CPSC, FCC, FTC, disclosures, GTIN, category gating) apply, asks the seller once for the facts only they know, checks account-side gating, and holds the write until the seller gives an explicit go. Triggers on: \"can I list this\", \"what do I need to sell X\", \"is this compliant\", listing requirements, help me list, or when a sibling listing skill is about to change product claims, ingredients, category, condition, images, or identifiers. Do NOT use for: reported issues (listing-issues), buyability (listing-buyability), search optimization (listing-searchability), or general program-policy Q&A unrelated to listings.",
+      "shipped_as": "amazon-listing-compliance",
+      "target_customer": "Amazon account health and compliance consultants"
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/listing-issues",
+      "name": "listing-issues",
+      "desc": "Fixes listing problems that surface as reported issues on a listing — missing or invalid attributes, and suppressions tied to an issue. Reads the listing's issues (severity + enforcement), prioritizes by impact, and previews every fix before it goes live. Triggers on: listing issues, listing errors, fix my listing, attribute errors, suppressed because of an issue, \"what's wrong with this listing\". Do NOT use for: why a listing isn't buyable when there's no issue (use listing-buyability), search visibility / optimization (use listing-searchability), creating new listings, inventory / stockout, advertising, or orders.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/listing-searchability",
+      "name": "listing-searchability",
+      "desc": "Diagnoses why a seller's listing isn't found in search and helps make it more discoverable. Checks whether the listing is discoverable at all, then optimizes the content shoppers search on — title, description, bullet points, and generic keywords — with the seller's approval. Triggers on: not showing up in search, can't be found, not discoverable, improve ranking, search visibility, optimize my listing, SEO. Do NOT use for: not-buyable (use listing-buyability) or fixing reported issues (use listing-issues).",
+      "shipped_as": "amazon-listing-searchability",
+      "target_customer": "Amazon 3P sellers managing their own listings"
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/listing-troubleshooter",
+      "name": "listing-troubleshooter",
+      "desc": "Top-level entry point for any \"something's wrong with my listing\" question. Does a quick scan to read the listing's status and issues, identifies the symptom, and routes the seller to the right specialist skill — issue-fixing, buyability, searchability, or compliance. Triggers on: something's wrong with my listing, troubleshoot my listing, my product has a problem, listing not working, where do I start, \"can I list this\", \"what do I need to sell X\". Routes to: listing-issues, listing-buyability, listing-searchability, listing-compliance.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/seller-analytics",
+      "name": "seller-analytics",
+      "desc": "Answers a seller's business-performance questions — inventory health, traffic, and sales — by querying the Amazon Selling Partner Connector analytics tools. Always discovers the real metric IDs first (never guesses metric names), then retrieves the data with the correct filters, grouping, and time range, and explains the result in plain language. Read-only: it reports numbers, it never changes anything. Triggers on: \"how are my sales / sessions / traffic\", \"am I at risk of a stockout\", \"how much inventory do I have\", \"what's my days of supply\", \"show me page views by ASIN\", \"when should I restock\", \"seller analytics\", \"business report\". Do NOT use for: changing prices or listings, creating shipments, tax/GST/financial-settlement reports, or establishing which account/marketplace to use (established by the connect flow).",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/sp-api-knowledge",
+      "name": "sp-api-knowledge",
+      "desc": "Answers Selling Partner API (SP-API) questions and guides developers from idea to working code, grounded strictly in the SP-API documentation knowledge base, never from general knowledge or web guesses. Searches the docs first, fetches full content, routes by question shape (factual lookup, how it works, getting started, which API to use, does-X-support, build an integration, design a solution), and pairs every answer with a visual such as a mermaid diagram, a table, or a design-proposal artifact when brainstorming. Read-only: it explains and designs, it never changes a seller account. Use for SP-API developer questions: how do I, which SP-API to use, does SP-API support X, rate limits, error codes, auth, getting started, build an integration, design or brainstorm, show me a schema or workflow, across Orders, Feeds, Listings, FBA, Reports, Notifications, Catalog, Pricing, and Vendor. Do NOT use for account actions (price, listing, inventory, shipment changes), live account analytics, or non-SP-API topics.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/stockout-prevention",
+      "name": "stockout-prevention",
+      "desc": "Monitors FBA inventory health, identifies stockout risks from sales velocity, and orchestrates prevention actions — primarily inbound-shipment gap analysis and restocking. Triggers on: inventory check, stockout risk, FBA stock levels, days of cover, days of supply, replenishment, \"am I going to run out\". Do NOT use for: catalog management, new product listings, advertising, or order fulfillment.",
+      "shipped_as": "amazon-stockout-prevention",
+      "target_customer": "FBA private label brands and Amazon 3P seller operations"
+    },
+    {
+      "repo": "amzn/selling-partner-agentic-toolkit",
+      "skillpath": "skills/support-case-helper",
+      "name": "support-case-helper",
+      "desc": "Guides an Amazon seller (Seller Central) who has a Selling Partner account or selling issue to the right Amazon support path. It gathers a few case details, assembles a clean, PII-free summary, and either (a) uses an Amazon Selling Partner connector tool to contact Seller Support / create a case when such a tool is available and the seller explicitly confirms, or (b) — when no such tool exists — points the seller to the Seller Central Help Center to open the case themselves. Triggers on: \"I need to contact Amazon about my account\", \"How do I open a support case?\", \"Something's wrong with my account and I need help\", \"I need additional help with Amazon\", \"can you open a case\", \"contact Amazon support\", \"connect me with Amazon support\". Do NOT use for: Vendors (Vendor Central) or any non–Seller Central use case; requests that are not Amazon Seller / Selling Partner support; diagnosing or fixing the underlying problem; or submitting a case without the seller's explicit confirmation.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "buluslan/amazon-listing-doctor",
+      "skillpath": ".",
+      "name": "amazon-listing-doctor",
+      "desc": "amazon-listing-doctor是由buluslan（公众号：新西楼.AI）研发的亚马逊Listing质检Skill，他会基于 CDQ算法 / A9 / COSMO / Alexa 四大底座知识，来给Listing进行全身体检和打分，输出一份诊断报告，帮你揪出\"流量加倍、弯道超车\"的机会点。 更多跨境电商 AI 实战内容，请关注公众号「新西楼.AI」。 Audits Amazon listing health across CDQ / A9 indexability / COSMO intent-coverage / Alexa discoverability, plus 2026 compliance rules (title 75-char, highlights 125-char, image defects). Pure diagnosis, zero dependencies, works offline. Trigger whenever the user mentions checking/auditing/scoring/diagnosing an Amazon listing's quality — in any language; 中文卖家说 listing 体检 / 质检 / 打分 / 诊断 / 健康度 / 质量分 时同样适用。",
+      "shipped_as": "amazon-listing-doctor",
+      "target_customer": ""
+    },
+    {
+      "repo": "clawic/skills",
+      "skillpath": "skills/amazon",
+      "name": "Amazon",
+      "desc": "Navigate Amazon as buyer, seller, or affiliate with price tracking, listing optimization, and smart purchasing decisions.",
+      "shipped_as": "amazon-marketplace-toolkit",
+      "target_customer": ""
+    },
+    {
+      "repo": "luotwo/BSC-Amazon-Rufus-Cosmo",
+      "skillpath": ".",
+      "name": "BSC-Amazon-Rufus-Cosmo",
+      "desc": "审计 Amazon ASIN 在 COSMO、Rufus 和 Listing 转化上的表现，并产出可直接落地的改写方案。用户提到 ASIN 分析、COSMO 审计、Rufus 适配、Listing 评分、语义盲区、Q&A、Backend Search Terms、图片卖点、A+ 方案，或只是说“分析这个 ASIN”“看下这个 listing 为什么卖不好”“帮我重写亚马逊文案”时都应触发；即使用户没有明确说 COSMO 或 Rufus，也优先使用本技能。输入通常是 1 个 ASIN，可附站点和补充证据；输出必须是基于证据的诊断、优先级和可执行文案。",
+      "shipped_as": "amazon-cosmo-listing-audit",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-a-plus-content",
+      "name": "amazon-a-plus-content",
+      "desc": "Amazon A+ Content strategy and creation. Module layouts, persuasive copy, comparison charts, image briefs, and conversion optimization. Use when the user asks about A+ Content, Enhanced Brand Content, product storytelling, or Amazon listing enhancement.",
+      "shipped_as": "amazon-a-plus-content",
+      "target_customer": "Amazon brand teams and content studios"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-advertising-strategy",
+      "name": "amazon-advertising-strategy",
+      "desc": "Comprehensive Amazon advertising strategy and campaign optimization. Sponsored Products, Sponsored Brands, Sponsored Display campaign management, budget allocation, ACoS optimization, and performance tracking. Use when the user asks about Amazon PPC, advertising strategy, campaign optimization, or Amazon ads management.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-backend-keywords",
+      "name": "amazon-backend-keywords",
+      "desc": "Amazon backend search term optimization and strategy. 250-byte limit management, keyword deduplication, prioritization frameworks, and search visibility optimization. Use when the user asks about backend keywords, search terms, Amazon SEO, or keyword optimization.",
+      "shipped_as": "amazon-backend-keywords",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-brand-analytics",
+      "name": "amazon-brand-analytics",
+      "desc": "Amazon Brand Analytics interpretation and strategic insights for Brand Registry owners. Decode Search Frequency Rank (SFR) data, analyze Market Basket patterns, interpret Item Comparison reports, and extract demographic insights to optimize product strategy and advertising spend. Works with Brand Analytics data from all Amazon marketplaces. Requires Brand Registry access. Use when: (1) analyzing Search Frequency Rank data for keyword opportunities, (2) interpreting Market Basket data for cross-sell and bundling, (3) understanding Item Comparison competitive positioning, (4) extracting customer demographic insights, (5) optimizing product portfolio based on customer behavior, (6) building data-driven advertising strategies.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-brand-registry",
+      "name": "amazon-brand-registry",
+      "desc": "Brand Registry enrollment guide — eligibility, application, benefits, A+ Content access, brand protection tools",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-brand-tailored-promotions",
+      "name": "amazon-brand-tailored-promotions",
+      "desc": "Brand Tailored Promotions — audience targeting, discount tiers, customer segmentation, repeat purchase incentives",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-buy-box",
+      "name": "amazon-buy-box",
+      "desc": "Amazon Buy Box strategy and optimization framework. Eligibility factor analysis, competitive pricing strategies, FBA vs FBM impact assessment, seller performance optimization, and Buy Box winning tactics. Use when the user asks about Amazon Buy Box, winning Buy Box, Buy Box eligibility, or Buy Box optimization.",
+      "shipped_as": "amazon-buy-box",
+      "target_customer": "Amazon price intelligence vendors and seller operations teams"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-category-ungating",
+      "name": "amazon-category-ungating",
+      "desc": "Category and brand ungating — requirements, documentation, appeal process, restricted categories guide",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-competitor-analysis",
+      "name": "amazon-competitor-analysis",
+      "desc": "Full-spectrum Amazon competitor analysis. Compare listings, pricing, reviews, advertising strategy, and market positioning against direct competitors. Identify weaknesses to exploit and strengths to counter. Use when the user asks about competitor analysis, competitive research, ASIN comparison, pricing analysis, or how to beat competitors on Amazon.",
+      "shipped_as": "amazon-competitor-analysis",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-competitor-monitoring",
+      "name": "amazon-competitor-monitoring",
+      "desc": "Amazon competitor monitoring and competitive intelligence for sellers. Track pricing changes, inventory levels, new product launches, review velocity, and advertising patterns for competitor ASINs. Set up monitoring alerts for price drops, stock-outs, and market changes. Works on 12 Amazon marketplaces. No API key required. Use when: (1) monitoring competitor pricing strategies, (2) tracking competitor inventory and stock patterns, (3) detecting new product launches in your category, (4) analyzing competitor review velocity and ratings, (5) identifying market opportunities from competitor gaps, (6) setting up competitive alerts and benchmarks.",
+      "shipped_as": "amazon-competitor-monitoring",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-coupon-strategy",
+      "name": "amazon-coupon-strategy",
+      "desc": "Coupon and promotion planning — coupon types, stacking rules, deal timing, redemption optimization",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-dayparting-strategy",
+      "name": "amazon-dayparting-strategy",
+      "desc": "PPC dayparting — bid scheduling by hour/day, peak shopping times, budget optimization by time slot",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-deal-finder",
+      "name": "amazon-deal-finder",
+      "desc": "Amazon deal planning and promotional strategy optimization. Lightning Deals, Best Deals, Coupons, Prime Exclusive Discounts analysis and ROI calculation. Deal eligibility assessment, timing optimization, and promotional campaign planning. Use when the user asks about Amazon deals, Lightning Deals, promotional planning, deal strategy, or Amazon promotions.",
+      "shipped_as": "amazon-deal-finder",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-display-ads",
+      "name": "amazon-display-ads",
+      "desc": "Amazon Sponsored Display campaign strategy and optimization. Audience targeting, retargeting campaigns, creative optimization, and performance management. Use when the user asks about Amazon display ads, audience targeting, retargeting, or Sponsored Display campaigns.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-enhanced-brand-content",
+      "name": "amazon-enhanced-brand-content",
+      "desc": "Premium A+ and Brand Story — module design, lifestyle imagery, comparison charts, mobile optimization",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-fba-calculator",
+      "name": "amazon-fba-calculator",
+      "desc": "Amazon FBA Calculator - Complete fee breakdown and profit analysis",
+      "shipped_as": "amazon-fba-calculator",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-fba-prep",
+      "name": "amazon-fba-prep",
+      "desc": "Build a product-specific Amazon FBA prep, labeling, packing, and shipment-readiness plan. Use when a seller asks how to prepare units for FBA, choose barcode and labeling steps, plan poly-bagging, bubble wrap, sets, case packs, cartons, dangerous-goods review, supplier or prep-center instructions, or prevent receiving delays. Do not use as a substitute for current Seller Central requirements.",
+      "shipped_as": "amazon-fba-prep",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-global-selling",
+      "name": "amazon-global-selling",
+      "desc": "Evaluate and plan Amazon marketplace expansion across countries and regions. Use when a seller asks which Amazon marketplace to enter, how to compare international demand and economics, what tax, product-compliance, logistics, localization, account, or launch workstreams to investigate, or how to build a gated global-selling roadmap. Do not use as legal, tax, customs, or certification advice.",
+      "shipped_as": "amazon-global-selling",
+      "target_customer": "Cross-border Amazon operators and EU and UK marketplace teams"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-international-listings",
+      "name": "amazon-international-listings",
+      "desc": "Multi-marketplace listing management — translation, pricing localization, BIL (Build International Listings)",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-inventory-management",
+      "name": "amazon-inventory-management",
+      "desc": "FBA inventory planning — restock timing, safety stock, IPI score optimization, stranded inventory recovery",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-keyword-research",
+      "name": "amazon-keyword-research",
+      "desc": "Amazon keyword research and market opportunity analysis for sellers. Retrieve autocomplete suggestions (long-tail keywords), analyze competitor landscape, and assess market opportunity for any keyword on 12 Amazon marketplaces (US/UK/DE/FR/IT/ES/JP/CA/AU/IN/MX/BR). No API key required. Make sure to use this skill whenever the user mentions Amazon product research, finding products to sell on Amazon, Amazon keyword ideas, niche analysis, competition analysis for Amazon, market opportunity on Amazon, comparing Amazon keywords, evaluating whether a product is worth selling, Amazon autocomplete data, seasonal demand for Amazon products, or anything related to researching what to sell on Amazon — even if they don't explicitly say 'keyword research'. Also trigger when the user asks vague questions like 'is this a good product to sell?', 'what's the competition like for X on Amazon?', 'should I sell X or Y?', or 'what are people searching for on Amazon?'.",
+      "shipped_as": "amazon-keyword-research",
+      "target_customer": "Amazon 3P sellers and product research teams"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-keyword-tracker",
+      "name": "amazon-keyword-tracker",
+      "desc": "Amazon keyword position monitoring and SERP analysis. Real-time position tracking, competitor movement alerts, search result changes, and keyword performance optimization. Use when the user asks about keyword monitoring, SERP tracking, position alerts, or search performance analysis.",
+      "shipped_as": "amazon-keyword-tracker",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-listing-images",
+      "name": "amazon-listing-images",
+      "desc": "Amazon product listing image strategy and optimization. Comprehensive shot planning, infographic design, lifestyle photography, mobile optimization, and conversion-focused visual content. Use when the user asks about Amazon images, product photography, visual optimization, or listing conversion.",
+      "shipped_as": "amazon-listing-images",
+      "target_customer": "Amazon content and photography studios"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-listing-optimization",
+      "name": "amazon-listing-optimization",
+      "desc": "Amazon listing builder and optimizer for sellers. Two modes: (A) Create — build keyword-optimized listings from scratch using keyword lists + product characteristics + AI copywriting, (B) Optimize — audit existing listings, find keyword gaps, score across 8 dimensions, and rewrite with missing keywords. Integrates with amazon-keyword-research for keyword input. Works on 12 Amazon marketplaces. No API key required. Use when: (1) creating a new Amazon listing from keywords, (2) auditing an existing listing for SEO and conversion, (3) checking keyword coverage in title/bullets/description, (4) generating listing copy with target keywords and tone, (5) comparing listings against competitors, (6) preparing a listing for launch or relaunch.",
+      "shipped_as": "amazon-listing-optimization",
+      "target_customer": "FBA private label brands and Amazon 3P sellers"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-negative-keywords",
+      "name": "amazon-negative-keywords",
+      "desc": "Amazon negative keyword management and optimization. Search term analysis, waste reduction, savings estimation, and automated negative keyword strategies. Use when the user asks about negative keywords, search term analysis, ad waste reduction, or PPC optimization.",
+      "shipped_as": "amazon-negative-keywords",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-niche-finder",
+      "name": "amazon-niche-finder",
+      "desc": "Profitable niche discovery for Amazon sellers. Identifies underserved markets with high demand but low competition. Analyzes market gaps, emerging segments, and untapped opportunities across categories. Use when the user asks about finding niches, profitable markets, underserved segments, market gaps, blue ocean opportunities, niche research, or what markets to enter on Amazon.",
+      "shipped_as": "amazon-seller-niche-finder",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-ppc-campaign",
+      "name": "amazon-ppc-campaign",
+      "desc": "Amazon PPC campaign builder and optimizer for sellers. Two modes: (A) Build — design a complete campaign structure from scratch with keyword groupings, bid calculations, and negative keyword lists, (B) Optimize — audit existing campaigns using search term reports, identify keyword funnel opportunities, calculate bid adjustments, and generate a week-by-week action plan. Integrates with amazon-keyword-research for keyword input. No API key required. Use when: (1) setting up Amazon PPC campaigns for a new product, (2) auditing existing campaign performance and ACoS, (3) optimizing keyword bids and negative keywords, (4) building Auto/Manual/Exact campaign structures, (5) analyzing search term reports for opportunities, (6) calculating break-even ACoS and target ACoS, (7) scaling profitable campaigns to Sponsored Brands or Display.",
+      "shipped_as": "amazon-ppc-campaign",
+      "target_customer": "Amazon advertising teams and in-house sellers"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-price-tracker",
+      "name": "amazon-price-tracker",
+      "desc": "Amazon price monitoring and competitive pricing intelligence. Real-time price tracking, Buy Box analysis, promotion detection, and dynamic pricing strategy optimization. Use when the user asks about price monitoring, competitor pricing, Buy Box tracking, or pricing strategy.",
+      "shipped_as": "amazon-price-tracker",
+      "target_customer": "Amazon price intelligence vendors and repricing teams"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-private-label",
+      "name": "amazon-private-label",
+      "desc": "Private label launch playbook — product selection, branding, supplier management, differentiation strategy",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-product-bundling",
+      "name": "amazon-product-bundling",
+      "desc": "Product bundling strategy — virtual bundles, multi-pack pricing, cross-sell bundles, bundle listing optimization",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-product-compliance",
+      "name": "amazon-product-compliance",
+      "desc": "Product compliance and safety — certifications, labeling requirements, restricted substances, documentation",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-product-photography",
+      "name": "amazon-product-photography",
+      "desc": "Plan shoot-ready Amazon product photography, listing image sets, infographics, lifestyle scenes, and production briefs. Use when a seller asks for an Amazon photo shot list, creative direction, image-pack plan, photography budget, DIY-versus-done-for-you decision, or handoff to a photographer or image-generation workflow. Do not use for listing copy or image-only performance auditing.",
+      "shipped_as": "amazon-product-photography",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-product-research",
+      "name": "amazon-product-research",
+      "desc": "Comprehensive product research and opportunity analysis for Amazon sellers. Analyzes demand, competition, profit potential, market entry barriers, and validates product ideas. Covers product sourcing, pricing strategy, and go-to-market planning. Use when the user asks about researching a product to sell, validating product ideas, product opportunity analysis, market research for Amazon, competition analysis, profit potential, should I sell this product, product viability, or any general product research questions.",
+      "shipped_as": "amazon-product-research",
+      "target_customer": "Amazon product research agencies and sourcing teams"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-profit-analyzer",
+      "name": "amazon-profit-analyzer",
+      "desc": "Comprehensive Amazon profit analysis and revenue optimization. Revenue waterfall analysis, hidden fee identification, ACoS impact assessment, return cost calculation, and profitability optimization strategies. Use when the user asks about Amazon profit analysis, profitability calculation, fee analysis, margin optimization, or revenue breakdown.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-rank-tracker",
+      "name": "amazon-rank-tracker",
+      "desc": "Amazon keyword rank tracking and performance analysis. Comprehensive ranking factor analysis, change diagnosis, improvement strategy development, and competitive position monitoring. Use when the user asks about keyword rankings, position tracking, ranking changes, or competitive analysis.",
+      "shipped_as": "amazon-rank-tracker",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-repricing-strategy",
+      "name": "amazon-repricing-strategy",
+      "desc": "Amazon repricing strategy and Buy Box optimization. Competitive pricing analysis, dynamic pricing rules, margin protection strategies, repricing tool selection, and automated pricing workflows. Use when the user asks about Amazon repricing, pricing strategy, Buy Box optimization, competitive pricing, or dynamic pricing.",
+      "shipped_as": "amazon-repricing-strategy",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-return-reduction",
+      "name": "amazon-return-reduction",
+      "desc": "Return rate reduction — root cause analysis, listing accuracy, packaging improvements, size guides",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-review-analyzer",
+      "name": "amazon-review-analyzer",
+      "desc": "Deep Amazon review analysis for competitive intelligence and product improvement. Extract sentiment patterns, recurring complaints, feature requests, and competitive insights from customer feedback. Turn reviews into actionable product development and marketing strategies. Use when the user asks about review analysis, customer feedback, product complaints, sentiment analysis, or what customers think about products.",
+      "shipped_as": "amazon-review-analyzer",
+      "target_customer": "Amazon review services and product teams"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-review-strategy",
+      "name": "amazon-review-strategy",
+      "desc": "Review generation strategy — Request a Review, follow-up emails, insert cards, Vine, early reviewer programs",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-sales-estimator",
+      "name": "amazon-sales-estimator",
+      "desc": "Amazon sales volume estimator for sellers and product researchers. Estimate monthly sales and revenue from BSR (Best Seller Rank), ASIN, or keyword. Three modes: (A) BSR Calculator — input BSR + marketplace + price + category to get instant sales estimate, (B) ASIN Lookup — input ASIN to auto-fetch data and estimate sales, (C) Keyword Market Analysis — input keyword to analyze total market size and competition. Works on 12 Amazon marketplaces. No API key required. Use when: (1) estimating how many units a product sells per month, (2) sizing a market or niche opportunity, (3) analyzing competitor sales performance, (4) comparing sales across price points, (5) identifying top sellers vs long-tail distribution.",
+      "shipped_as": "amazon-sales-estimator",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-search-optimization",
+      "name": "amazon-search-optimization",
+      "desc": "Amazon search ranking optimization and A9 algorithm mastery. Comprehensive SEO strategy, indexing optimization, keyword ranking improvement, and search visibility enhancement. Use when the user asks about Amazon SEO, A9 algorithm, search ranking, or product discoverability.",
+      "shipped_as": "amazon-search-optimization",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-seasonal-planning",
+      "name": "amazon-seasonal-planning",
+      "desc": "Seasonal sales calendar — Prime Day, Black Friday, Q4 prep, inventory planning, promotion scheduling",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-seller-analytics",
+      "name": "amazon-seller-analytics",
+      "desc": "Seller storefront analysis and competitive intelligence for Amazon. Analyzes seller revenue estimation, product portfolio strategy, growth trajectory, and market positioning. Reverse-engineer successful seller strategies and identify expansion opportunities. Use when the user asks about analyzing sellers, competitor seller analysis, seller revenue estimation, storefront analysis, seller strategy, or learning from successful Amazon sellers.",
+      "shipped_as": "amazon-seller-analytics",
+      "target_customer": "Amazon seller operations teams and management"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-shipping-calculator",
+      "name": "amazon-shipping-calculator",
+      "desc": "Amazon FBA and FBM shipping cost calculator and fulfillment optimization. Dimensional weight analysis, storage fee calculation, removal cost estimation, and fulfillment method comparison. Use when the user asks about Amazon shipping costs, FBA fees, fulfillment costs, storage fees, or shipping calculations.",
+      "shipped_as": "amazon-shipping-calculator",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-storefront-design",
+      "name": "amazon-storefront-design",
+      "desc": "Amazon Store builder — page layouts, brand story, shoppable images, traffic driving, conversion optimization",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-subscribe-save",
+      "name": "amazon-subscribe-save",
+      "desc": "Subscribe & Save optimization — enrollment, discount tiers, frequency optimization, retention analysis",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-suspension-appeal",
+      "name": "amazon-suspension-appeal",
+      "desc": "Account suspension prevention and appeal — policy violations, Plan of Action writing, reinstatement process",
+      "shipped_as": "amazon-suspension-appeal",
+      "target_customer": "Amazon account health and compliance consultants"
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-trending-products",
+      "name": "amazon-trending-products",
+      "desc": "Trending products and rising categories discovery for Amazon sellers. Analyzes Best Seller Rank patterns, seasonal trends, new release momentum, and emerging niches. Identifies product opportunities before they peak. Use when the user asks about what's trending on Amazon, hot products, rising categories, seasonal opportunities, viral products, what to sell next, emerging niches, or early-mover opportunities. Also trigger for questions like 'what should I sell now?', 'what products are doing well?', 'find me trending niches', or 'what's hot on Amazon?'.",
+      "shipped_as": "amazon-trending-products",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-variation-strategy",
+      "name": "amazon-variation-strategy",
+      "desc": "Parent-child variation planning — when to merge/split, color/size variations, ranking benefits",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-vine-program",
+      "name": "amazon-vine-program",
+      "desc": "Vine review program strategy — enrollment, product selection, timing, review quality maximization",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "amazon-wholesale-sourcing",
+      "name": "amazon-wholesale-sourcing",
+      "desc": "Wholesale product sourcing — supplier discovery, negotiation, MOQ optimization, margin analysis",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/Amazon-Skills",
+      "skillpath": "tariff-calculator-amazon",
+      "name": "tariff-calculator-amazon",
+      "desc": "Universal tariff calculator for Amazon sellers. Calculate import duties, landed costs, and VAT/GST for any trade route. Supports CN→US, CN→EU, US→EU, EU→US, US→CN and custom origin/destination pairs. Includes Section 301 tariffs, trade agreement rates (USMCA, EVFTA), and HS code lookup. No API key required.",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillpath": "brand-protection/brand-protection-amazon",
+      "name": "brand-protection-amazon",
+      "desc": "Amazon brand protection toolkit. Detect hijackers, counterfeits, and unauthorized sellers. Includes MAP violation monitoring, trademark abuse detection, complaint templates for Brand Registry, and test buy evidence collection guides. No API key required.",
+      "shipped_as": "amazon-brand-protection",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillpath": "minimum-advertised-price",
+      "name": "Minimum Advertised Price",
+      "desc": "",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillpath": "product-differentiation/product-differentiation-amazon",
+      "name": "product-differentiation-amazon",
+      "desc": "Amazon product differentiation strategy tool. Analyze competitor weaknesses, extract pain points from negative reviews, identify unique selling points from positive reviews, and generate actionable differentiation strategies. Progressive L1-L4 analysis depth. No API key required.",
+      "shipped_as": "amazon-product-differentiation",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillpath": "profit-margin-calculator/profit-margin-calculator-amazon",
+      "name": "profit-margin-calculator-amazon",
+      "desc": "Amazon profit margin calculator for sellers. Calculate cost breakdowns, profit margins, break-even points, and get pricing recommendations. Supports single product analysis and batch calculations. Input product cost, shipping, FBA fees, and get instant profitability analysis. No API key required. Use when: (1) evaluating new product profitability before sourcing, (2) diagnosing existing product margins, (3) adjusting pricing strategy, (4) analyzing multiple SKUs at once.",
+      "shipped_as": "amazon-profit-margin-calculator",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillpath": "review-checker/amazon-review-checker",
+      "name": "amazon-review-checker",
+      "desc": "Amazon review authenticity analyzer. Detect fake reviews, suspicious patterns, and rating manipulation. Includes time clustering detection, content similarity analysis, rating distribution checks, and verified purchase validation. Progressive analysis with L1-L4 depth levels. No API key required.",
+      "shipped_as": "amazon-review-checker",
+      "target_customer": ""
+    },
+    {
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillpath": "supply-chain-optimization/supply-chain-optimization-amazon",
+      "name": "supply-chain-optimization-amazon-lite",
+      "desc": "Supply Chain Optimization (Lite) - Diagnose bottlenecks and provide cost reduction strategies through conversation",
+      "shipped_as": "",
+      "target_customer": ""
+    },
+    {
+      "repo": "samansalari/Amazon-UK-EU-Skillset",
+      "skillpath": "amazon",
+      "name": "amazon",
+      "desc": "Amazon UK/EU private-label suite. Use for /amazon, product research, sourcing from China, margins, fees, VAT, compliance, listings, ads, stock, or the status of the user's Amazon research.",
+      "shipped_as": "amazon-uk-eu-business",
+      "target_customer": ""
+    }
+  ],
+  "shipped": {
+    "affiliate-amazon-listicle": {
+      "source_repo": "Affitor/affiliate-skills",
+      "source_skill": "skills/blog/listicle-generator",
+      "target_customer": "Amazon Associates publishers and content teams",
+      "desc": "Write an Amazon best-of list article for an affiliate publisher. Picks the list size, builds the product set from the live Amazon data, writes each entry as a mini-review with the price, the rating, the pros, the cons, and the call to action, and writes the comparison table, the how-to-choose section, and the FAQ. Use it when the user asks for a top ten list, a best of article, a roundup post, or a product roundup for Amazon."
+    },
+    "affiliate-amazon-niche-finder": {
+      "source_repo": "Affitor/affiliate-skills",
+      "source_skill": "skills/research/monopoly-niche-finder",
+      "target_customer": "Amazon Associates publishers and content teams",
+      "desc": "Find the Amazon niches where a publisher can be the only voice. Crosses two domains the publisher knows, generates the intersection niches, validates each one against the live Amazon data, scores them, and maps the content roadmap. Use it when the user wants a blue ocean niche, says find my niche, wants a niche nobody covers, is stuck in a crowded niche, or wants the intersection niche to publish Amazon content in."
+    },
+    "amazon-a-plus-content": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-a-plus-content",
+      "target_customer": "Amazon brand teams and content studios",
+      "desc": "Plan the A+ Content of an Amazon listing. Writes the module architecture that follows the customer journey, the copy for each module, the image brief for each module, and the comparison chart that beats the alternative. Use it when the user asks for A plus content, for enhanced brand content, for the A content modules, for the comparison chart, or for the enhanced listing of a brand."
+    },
+    "amazon-ads-audit": {
+      "source_repo": "AgriciDaniel/claude-ads",
+      "source_skill": "skills/ads-amazon",
+      "target_customer": "Amazon advertising agencies and retail media teams",
+      "desc": "Audit an Amazon Ads account against a control set that covers measurement, campaign structure, targeting, retail readiness, creative, budget, policy, and experiment design. Produces scored findings with the evidence for each one. Use it for an Amazon Ads audit, for a sponsored ads review, for an ACoS or TACOS question, for a retail media readiness check, or when a seller wants to know which part of the account is weak."
+    },
+    "amazon-buy-box": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-buy-box",
+      "target_customer": "Amazon price intelligence vendors and seller operations teams",
+      "desc": "Read and improve the Buy Box position of an Amazon listing. Checks the Buy Box eligibility factors, reads the competitive landscape of the offer, plans the price and the fulfilment and the account moves that win the Buy Box, and sets the monitoring that keeps it. Use it when the user asks why a product lost the Buy Box, why it is not the featured offer, how to win the Buy Box, or what the Buy Box is worth."
+    },
+    "amazon-fba-inbound": {
+      "source_repo": "amzn/selling-partner-agentic-toolkit",
+      "source_skill": "fba-inbound-management",
+      "target_customer": "FBA private label brands and Amazon 3P seller operations",
+      "desc": "Guide a seller end to end through sending inventory to the Amazon fulfilment network, which is creating an inbound plan, packing, placement, transportation, the delivery window, and shipment confirmation, plus the status checks, the modifications, and the cancellation. Use it when the user asks to send inventory to FBA, to create an inbound plan, to ship to FBA, for the inbound shipment status, to cancel an inbound plan, to add tracking, for the FNSKU labels, for the prep requirements, or to schedule a drop-off. Do not use it for stockout forecasting, a listing issue, advertising, or an order."
+    },
+    "amazon-global-selling": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-global-selling",
+      "target_customer": "Cross-border Amazon operators and EU and UK marketplace teams",
+      "desc": "Decide and run an Amazon marketplace expansion. Compares the candidate marketplaces on one decision model, builds a landed-economics model with the assumptions written down, maps the tax, customs, product, packaging, and account questions that need a qualified review, and recommends a pilot market with the go, hold, and stop gates. Use it when the user asks to expand to another Amazon country, to compare marketplaces, to plan a European launch, or to work out whether a market is worth entering."
+    },
+    "amazon-keyword-research": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-keyword-research",
+      "target_customer": "Amazon 3P sellers and product research teams",
+      "desc": "Amazon keyword research and market-opportunity analysis for sellers. Mine long-tail terms from Amazon autocomplete, read the competitor landscape, and score the opportunity for a keyword on 12 marketplaces (US, UK, DE, FR, IT, ES, JP, CA, AU, IN, MX, BR). Use it whenever the user asks what to sell on Amazon, wants Amazon keyword ideas, wants a niche or competition read, asks whether a product is worth selling, or asks what people are searching for on Amazon, even without saying keyword research."
+    },
+    "amazon-listing-buyability": {
+      "source_repo": "amzn/selling-partner-agentic-toolkit",
+      "source_skill": "listing-buyability",
+      "target_customer": "Amazon 3P sellers and marketplace operations teams",
+      "desc": "Diagnose why an Amazon listing cannot be bought and give the reason with the next step. Checks the three things that make a listing buyable, which are a complete product, a valid purchasable offer, and available inventory, then fixes the offer with the seller's approval or routes inventory elsewhere. Use it when customers cannot buy a product, when a listing is inactive, when there is no Buy Box, or when a price or offer is missing. Do not use it for search visibility or for replenishing stock."
+    },
+    "amazon-listing-compliance": {
+      "source_repo": "amzn/selling-partner-agentic-toolkit",
+      "source_skill": "listing-compliance",
+      "target_customer": "Amazon account health and compliance consultants",
+      "desc": "Run the pre-flight compliance gate before any Amazon listing write. Identifies which listing and regulatory requirements apply, such as FDA, EPA, CPSC, FCC, FTC, disclosures, GTIN, and category gating, asks the seller once for the facts only the seller knows, checks the account side of the gate, and holds the write until the seller gives an explicit go. Use it when a seller asks can I list this, what do I need to sell this, or is this compliant, and whenever a sibling listing skill is about to change claims, ingredients, category, condition, images, or identifiers."
+    },
+    "amazon-listing-images": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-listing-images",
+      "target_customer": "Amazon content and photography studios",
+      "desc": "Plan the image set of an Amazon listing. Writes the visual strategy from the customer and the competition, the shot list with the technical specifications for every slot, and the measurement plan that decides which image stays. Use it when the user asks for the Amazon images, the image set, the photo brief, the infographic plan, the main image rules, or how to improve the images of a listing."
+    },
+    "amazon-listing-optimization": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-listing-optimization",
+      "target_customer": "FBA private label brands and Amazon 3P sellers",
+      "desc": "Create or optimize an Amazon listing copy from a keyword set or a competitor ASIN. Writes the title, the bullet points, the description, and the backend search terms, then scores the listing on eight dimensions and reports the keyword coverage before and after. Use it when the user asks to write an Amazon listing, to improve a listing, to find the missing keywords of a listing, or to score an existing listing."
+    },
+    "amazon-listing-searchability": {
+      "source_repo": "amzn/selling-partner-agentic-toolkit",
+      "source_skill": "listing-searchability",
+      "target_customer": "Amazon 3P sellers managing their own listings",
+      "desc": "Diagnose why an Amazon listing is not found in search and make it more discoverable. Checks whether the listing is indexed at all, then improves the content shoppers search on, which is the title, the description, the bullet points, and the generic keywords, with the seller's approval. Use it when a product does not show up in search, when a seller asks to improve ranking or search visibility, or when a listing needs search optimization. Do not use it for a listing that cannot be bought, or for a listing with a reported issue."
+    },
+    "amazon-ppc-campaign": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-ppc-campaign",
+      "target_customer": "Amazon advertising teams and in-house sellers",
+      "desc": "Build or optimize an Amazon PPC campaign. Sets the financial target, collects the keywords, structures the campaigns into auto discovery, manual exact, manual broad, and product targeting, sets the opening bids, builds the negative keyword list, and writes the campaign blueprint. Use it when the user asks to launch Amazon ads, to build a PPC structure, to set bids, to cut the negative keywords, or to fix a campaign that is spending without converting. Do not use it for a general ad strategy on other channels."
+    },
+    "amazon-price-tracker": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-price-tracker",
+      "target_customer": "Amazon price intelligence vendors and repricing teams",
+      "desc": "Track and act on the price of an Amazon product and its competitors. Sets the price monitoring, the alert rules, and the dynamic pricing response, reads the competitive pricing intelligence, and writes the automation rules. Use it when the user asks to track a price, to watch a competitor price, to set a price alert, to build a repricing rule, or to read the price movement of an ASIN."
+    },
+    "amazon-product-research": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-product-research",
+      "target_customer": "Amazon product research agencies and sourcing teams",
+      "desc": "Research an Amazon product opportunity end to end. Reads the market intelligence, the competition, the demand, the profit, and the barriers to entry, then scores the opportunity out of 10 and says whether to enter, test, or reject. Use it when the user asks whether a product is worth selling on Amazon, wants a full market analysis of a product, wants to compare two product opportunities, or wants the competition and the profit of a niche on Amazon."
+    },
+    "amazon-review-analyzer": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-review-analyzer",
+      "target_customer": "Amazon review services and product teams",
+      "desc": "Turn the reviews of an Amazon product into product and marketing decisions. Reads the sentiment pattern, mines the complaints and ranks them, extracts the feature requests, and reads the competitive review intelligence. Use it when the user asks what customers say about a product, wants the complaints ranked, wants the feature requests, wants a review sentiment analysis, or wants the reviews of a competitor read against their own."
+    },
+    "amazon-seller-analytics": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-seller-analytics",
+      "target_customer": "Amazon seller operations teams and management",
+      "desc": "Read the numbers of an Amazon seller account and turn them into decisions. Reads the sales, the traffic, the conversion, the buy box, the price, the stock, and the advertising together, finds where the loss is, and writes the actions with the read-back date. Use it when the user asks why sales fell, wants a business review, wants the account performance read, or asks what to fix first in the account."
+    },
+    "amazon-stockout-prevention": {
+      "source_repo": "amzn/selling-partner-agentic-toolkit",
+      "source_skill": "stockout-prevention",
+      "target_customer": "FBA private label brands and Amazon 3P seller operations",
+      "desc": "Monitor FBA inventory health, find the stockout risk from the sales velocity, and drive the prevention work, which is the inbound shipment gap analysis and the restock. Use it when the user asks for an inventory check, the FBA stock level, the days of cover, the days of supply, the replenishment timing, or whether the seller is going to run out. Do not use it for catalogue management, a new product listing, advertising, or order fulfilment."
+    },
+    "amazon-suspension-appeal": {
+      "source_repo": "nexscope-ai/Amazon-Skills",
+      "source_skill": "amazon-suspension-appeal",
+      "target_customer": "Amazon account health and compliance consultants",
+      "desc": "Prepare an Amazon account suspension appeal. Collects the violation facts through a structured intake, drafts the Plan of Action with its root cause, its corrective actions, and its preventive measures, and lays out the reinstatement process. Use it when the user asks how to appeal an Amazon suspension, has a policy violation, needs a Plan of Action drafted, or wants to prevent the next suspension."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "prompt": "Would Rufus recommend my drill B0SOMEASIN01?",
+    "expected_output": "Should read the listing and the reviews, should decide the problem type, should score the seven dimensions, should give the ten blocks of the report bound to the evidence, and should say that the audit is not a measurement of the assistant.",
+    "assertions": [
+      "Reads the listing and the reviews",
+      "Names the problem type and scores the seven dimensions",
+      "Gives the ten blocks of the report",
+      "Layers the evidence in the three layers",
+      "Ranks the actions as P0, P1 or P2 in the order correct, complete, strengthen, polish",
+      "Says that the audit is not a measurement of the assistant"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the review read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "My listing is fine for humans but AI assistants never mention it. Why?",
+    "expected_output": "Should read the listing and the reviews, should give the semantic search blind spot and the COSMO node diagnosis, should name the missing query attributes as P0, should rewrite the title and the bullets in the upstream order, and should name the fields the read did not return.",
+    "assertions": [
+      "Reads the listing and the reviews",
+      "Gives the semantic search blind spot and the COSMO node diagnosis",
+      "Names the missing attribute as P0",
+      "Rewrites the title in the five part order",
+      "Names the fields the read did not return"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the review read"
+    ]
+  }
+]

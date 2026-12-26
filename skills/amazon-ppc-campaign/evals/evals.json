@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "prompt": "Build me an Amazon PPC campaign for a product that costs 12 dollars, sells for 29.99, and has a 45 percent margin.",
+    "expected_output": "Should read the listing for the price, should write the financial framework with the break-even ACoS, the target ACoS of the launch and of the mature stage and the Max CPC formula, should build the four campaigns (the Auto, the Manual Exact, the Manual Broad and the Product Targeting), should set the starting bids relative to the Exact bid, should build the negative keyword seed list with the cross-campaign negatives, and should write the campaign blueprint.",
+    "assertions": [
+      "Reads the listing for the price",
+      "Writes the financial framework before any bid, with the break-even ACoS, the target ACoS and the Max CPC formula",
+      "Builds the auto, exact, broad and product targeting campaigns",
+      "Sets the starting bids relative to the Exact bid at 70 to 80, 50 to 70 and 50 to 70 per cent",
+      "Builds the negative keyword seed list and names the campaigns it applies to",
+      "Writes the campaign blueprint"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the Amazon search"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "My campaign spent 300 dollars with no sales. What do I do?",
+    "expected_output": "Should read the search term report, should audit the five dimensions, should apply the funnel rules (the term with 2 or more orders migrates, the term with 10 or more clicks and 0 sales becomes a negative, the term under 20 clicks is undecided), should apply the bid adjustments to the keywords with 20 or more clicks, and should write the four priority groups with a read-back date.",
+    "assertions": [
+      "Reads the search term report from the Amazon Ads API and audits the five dimensions",
+      "Applies the funnel rules with the 2 orders, 10 clicks and 20 clicks thresholds",
+      "Marks a term with fewer than 20 clicks as undecided",
+      "Applies the bid adjustment table from the Amazon Ads API for the keywords with 20 or more clicks",
+      "Writes the negative keywords, the migrations, the bid adjustments and the budget move from the Amazon Ads API data",
+      "Gives every change a read-back date, read back from the Amazon Ads API"
+    ],
+    "files": [],
+    "reads": [
+      "the account export"
+    ]
+  }
+]

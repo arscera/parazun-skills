@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "prompt": "What is my margin on B0YOURPRODUCT on Amazon US?",
+    "expected_output": "Should read the listing for the price and the measurements, should lay out the whole cost stack with the source of every line from the seller's own account, should give the margin in money and in per cent, and should name the missing lines and what they would change.",
+    "assertions": [
+      "Reads the listing for the price and the measurements",
+      "Lays out the cost breakdown with the eight components and the share of each, from the cost lines of the seller's own account",
+      "Gives the margin in money and in per cent, from the cost lines of the seller's own account",
+      "Names the missing lines and what they would change"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the seller account"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "What price do I need for a 15 per cent margin on B0YOURPRODUCT?",
+    "expected_output": "Should read the listing, should use the rates and the costs of the seller's own account, should give the price with the arithmetic, and should give the break-even price and the safety margin.",
+    "assertions": [
+      "Reads the listing",
+      "Uses the rates and the costs of the seller's own account",
+      "Gives the price with the arithmetic, from the cost lines of the seller's own account",
+      "Gives the break-even price and the safety margin, from the cost lines of the seller's own account"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the seller account"
+    ]
+  }
+]

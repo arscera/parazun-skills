@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "prompt": "What is trending in small appliances on Amazon US?",
+    "expected_output": "Should walk the category tree to the node of the category, should read the new releases and the best sellers of the node, should read the listing of the products it names for the rank and the price, should read the competition of the term, should give the top five opportunities with the seven fields of the upstream, and should say what it could not answer.",
+    "assertions": [
+      "Finds the node of the category in the category tree",
+      "Reads the new releases and the best sellers of the node",
+      "Reads the listing of the products it names for the best seller rank and the price",
+      "Reads the competition density of the term and its top sellers",
+      "Gives the top five opportunities with the seven fields of the upstream",
+      "Says that one read is a snapshot and gives no momentum score",
+      "States the read date, the marketplace, the node id and the number of rows it compared"
+    ],
+    "files": [],
+    "reads": [
+      "the web search",
+      "the Amazon search",
+      "the product read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Which new products in kitchen gadgets should I keep an eye on?",
+    "expected_output": "Should read the new releases of the category, should give the rating count of each product so the reader can see how early it is, should say that the date a product was first available was not read, should not claim a growth rate it did not measure, and should say how many rows it compared.",
+    "assertions": [
+      "Reads the new releases of the category",
+      "Gives the rating count of each product",
+      "Says the date a product was first available was not read",
+      "Does not claim a growth rate",
+      "States the read date and the number of rows it compared"
+    ],
+    "files": [],
+    "reads": [
+      "the product read"
+    ]
+  },
+  {
+    "id": 3,
+    "prompt": "Where is the opportunity in the market for a heated blanket, and what would it take to enter?",
+    "expected_output": "Should read the competition density of the term and its top sellers, should place the opportunity in the matrix with the demand and the competition it read, should name the barrier to entry from the reads and say the investment required is MISSING when no read carries it, and should say the written reviews were not read.",
+    "assertions": [
+      "Reads the competition density of the term and the top sellers of it",
+      "Places the opportunity in the matrix of the reference and names the demand and the competition it read",
+      "Names the barrier to entry from the reads, and says the investment required is MISSING when no read carries it",
+      "Says the written reviews were not read",
+      "States the read date and the sample the band covers"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the product read"
+    ]
+  }
+]

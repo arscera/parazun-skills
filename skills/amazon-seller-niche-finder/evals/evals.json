@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "prompt": "Find profitable niches in home and garden on Amazon.",
+    "expected_output": "Should map the category into its subcategories, its long-tail terms and its underserved segments, should validate the demand of every candidate with the signals it can read, should read the competition, the price range, the ratings, the brands and the complaints of the leaders, should assess the profit potential and the market size, and should deliver the top five niches with the seven weighted factors, the arithmetic and the opportunity category of each one. Should say that the demand estimate is an indirect signal and that the market size projection needs validation.",
+    "assertions": [
+      "Maps the category into candidate niches before it scores one",
+      "Validates the demand with the terms, the community, the content and the trend, and names the source of each",
+      "Reads the result count, the price range, the ratings and the brands of the leaders",
+      "Reads the complaints of the niche and puts the size of the sample beside the claim",
+      "Delivers the top five niches with the seven factor scores and the arithmetic",
+      "Names the opportunity category of every niche",
+      "Says that the demand estimate is an indirect signal and that the market size needs validation"
+    ],
+    "files": [],
+    "reads": [
+      "the web search",
+      "the Amazon search",
+      "the review read",
+      "the page read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Discover niche opportunities in fitness equipment under $100.",
+    "expected_output": "Should name the candidate niches of the category, should read the price range of every candidate and say which price ranges are empty, should score the competition on the scale where 10 is the lowest competition, should read the wholesale cost, the fees and the market size from the web search and name those sources, and should deliver the scanner table and the cross-category map with the top recommendation.",
+    "assertions": [
+      "Names the candidate niches, the marketplace and the read date",
+      "Reads the price range of every candidate and names the empty ranges",
+      "Scores the competition so that a score of 10 is the lowest competition",
+      "Names the source of the wholesale cost, the fees and the market size",
+      "Delivers the quick scanner table and the cross-category map",
+      "Gives the top recommendation with the reason"
+    ],
+    "files": [],
+    "reads": [
+      "the web search",
+      "the Amazon search",
+      "the review read",
+      "the page read"
+    ]
+  }
+]

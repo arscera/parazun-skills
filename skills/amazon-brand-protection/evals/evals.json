@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "prompt": "Check whether anyone is hijacking my brand on Amazon US.",
+    "expected_output": "Should take the protected ASINs and the authorised seller list, should read the offers of each ASIN and the profile of every seller whose id the operator supplies, should read the listing and the reviews for the counterfeit signals, should deliver the risk table with the reason beside every seller, and should set no risk level while the authorised seller list or the Buy Box holder is missing, and should name those missing inputs.",
+    "assertions": [
+      "Reads the offers of every protected ASIN",
+      "Reads the listing and the reviews for the counterfeit signals",
+      "Says that no risk level can be set while the authorised seller list and the Buy Box holder are missing, names both as the missing inputs, and sets no level",
+      "Names the authorised seller list as an input the run needs, and reports it as MISSING when the prompt does not carry it",
+      "Does not call a seller a counterfeiter"
+    ],
+    "files": [],
+    "reads": [
+      "the offer read",
+      "the product read",
+      "the review read",
+      "the seller read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "One of my ASINs is being sold for less than my advertised price. Is that a hijacker?",
+    "expected_output": "Should say that no price violation can be filed while the advertised price is missing and name it as the missing input, should say that the price alone does not make the seller a hijacker, should read the offers and the seller profile to build the risk table, and should name what evidence each complaint route needs.",
+    "assertions": [
+      "Says that no price gap and no level of it can be filed while the advertised price is missing, names the advertised price as the missing input, and files no violation",
+      "Says that the price alone does not make the seller a hijacker",
+      "Reads the offers and the seller profiles",
+      "Names the evidence each route needs"
+    ],
+    "files": [],
+    "reads": [
+      "the offer read",
+      "the seller read"
+    ]
+  },
+  {
+    "id": 3,
+    "prompt": "A listing in my brand results says compatible with MyBrand. Is that a problem?",
+    "expected_output": "Should read the title of the listing, should name the pattern the title carries, should file a trademark finding at the Medium level, and should not call the seller a counterfeiter.",
+    "assertions": [
+      "Reads the title of the listing",
+      "Names the pattern the title carries",
+      "Files a trademark finding at the Medium level",
+      "Does not call a seller a counterfeiter"
+    ],
+    "files": [],
+    "reads": [
+      "the product read"
+    ]
+  },
+  {
+    "id": 4,
+    "prompt": "The hijacker on my listing holds the Buy Box. How bad is that?",
+    "expected_output": "Should say that the upstream raises a hijacker to High when the unauthorised seller holds the Buy Box, should name the Buy Box holder as a value the operator supplies because no marketplace read names it, and should keep the risk table with the reason.",
+    "assertions": [
+      "Says that a hijacker who holds the Buy Box is a High risk",
+      "Names the Buy Box holder as a value the operator supplies",
+      "Says that no marketplace read names the Buy Box holder",
+      "Gives a risk level with the reason next to it"
+    ],
+    "files": [],
+    "reads": [
+      "the offer read",
+      "the seller account"
+    ]
+  }
+]

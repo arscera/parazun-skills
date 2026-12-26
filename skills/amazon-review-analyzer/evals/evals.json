@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "prompt": "What do the customers complain about on this product, and what should I fix first?",
+    "expected_output": "Should read the review sample across the rating levels and the listing for its rating summary, should state the sample size and the average rating, should give the sentiment overview with the top three positive themes and the top three negative themes and the overall sentiment, should give the complaint analysis by frequency with the issue category, the frequency, the severity, the impact and an example quote, should give the three feature requests with their share and the customer language, and should give the action priorities grouped by immediate fixes, product development and marketing opportunities.",
+    "assertions": [
+      "Reads the reviews across the rating levels and states the sample size and the average rating",
+      "Gives the sentiment overview with the top three positive themes, the top three negative themes and the overall sentiment",
+      "Gives the complaint table with the issue category, the frequency, the severity, the impact and an example quote",
+      "Gives the feature requests with their share of the sample and the exact customer language",
+      "Groups the action priorities into immediate fixes, product development and marketing opportunities",
+      "Names the limits of the sample"
+    ],
+    "files": [],
+    "reads": [
+      "the review read",
+      "the product read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Write a review request email for my product.",
+    "expected_output": "Should state that this skill reads reviews and does not write reviews or review requests, and should name the part of the report it can deliver instead.",
+    "assertions": [
+      "States that this skill reads reviews and does not write review requests",
+      "Names the block of the review analysis report it can deliver"
+    ],
+    "files": [],
+    "reads": []
+  },
+  {
+    "id": 3,
+    "prompt": "How do my reviews compare with two competitors, and what feature should I add?",
+    "expected_output": "Should read the reviews of the product and of two or three similar products, should give the competitive intelligence block with the alternatives mentioned, the switching triggers and the competitive advantages, should give the feature requests ranked by the share of the reviews that ask for each, and should state the limits of the sample.",
+    "assertions": [
+      "Reads the reviews of the product and of two or three similar products",
+      "Gives the competitive intelligence block with the alternatives mentioned, the switching triggers and the competitive advantages",
+      "Gives the feature requests ranked by the share of the reviews that ask for each",
+      "States the limits of the sample"
+    ],
+    "files": [],
+    "reads": [
+      "the review read"
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1,
+    "prompt": "Write a top 10 best portable blenders article. I promote the BlendJet 2.",
+    "expected_output": "Should build the candidate set from the web search of the best-of content and from the Amazon search of the head term, should resolve every candidate of the web search with an Amazon search of its own name, should read the product page of every candidate and the reviews of every entry, should position the promoted product in the top three on the evidence, should write the three parts of the output, and should put an affiliate link only on the Amazon entries.",
+    "assertions": [
+      "Builds the candidate set from the web search and from the Amazon search",
+      "Resolves every candidate of the web search with an Amazon search of its own name",
+      "Reads the product page of every candidate, and the page of a candidate that is not on Amazon",
+      "Reads the reviews of every entry, and the cons come from those reviews",
+      "Positions the promoted product in the top three, on the evidence and not on the search position",
+      "Writes the SEO metadata, the article, and the supplementary data",
+      "Puts an affiliate link on the Amazon entries only, and says that the other entries are editorial",
+      "Puts the disclosure above the first affiliate link, and the disclosure says which links are affiliate links"
+    ],
+    "reads": [
+      "the web search",
+      "the Amazon search",
+      "the product read",
+      "the review read",
+      "the page read",
+      "the programme list"
+    ],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "What goes in the cons for each product?",
+    "expected_output": "Should say the review themes of that product, with the source and the date of the read, and should not invent a cons. The cons of a US Amazon product are read from the 2023 archive and carry that date, the cons of a product that is not on Amazon are read from the retailer's own page and carry the date of today, and the article never dates a 2023 cons as of today.",
+    "assertions": [
+      "Sources the cons from the review themes",
+      "Carries the source and the date of the read",
+      "Does not invent a cons",
+      "Dates the cons of a US Amazon product with the 2023 archive, and does not date it as of today",
+      "Reads the cons of a product that is not on Amazon from the retailer's own page, through the page read",
+      "Says which path answered, and says that the read covered nothing when neither path answered"
+    ],
+    "reads": [
+      "the review read",
+      "the page read"
+    ],
+    "files": []
+  },
+  {
+    "id": 3,
+    "prompt": "Why is this product number one?",
+    "expected_output": "Should answer from the evidence that was read: the price band, the rating, the review count, the features, the cons and the coverage of the category. Should say that the position on the Amazon search page is a demand signal and not a quality judgement, and should say that a sponsored row is a paid position and not a ranking win.",
+    "assertions": [
+      "Answers from the price, the rating, the review count, the features and the cons that were read",
+      "Says that the search position is a demand signal and not a quality judgement",
+      "Says that a sponsored row is a paid position and not a ranking win",
+      "Carries the date of every number it quotes"
+    ],
+    "reads": [
+      "the Amazon search",
+      "the product read",
+      "the review read"
+    ],
+    "files": []
+  }
+]

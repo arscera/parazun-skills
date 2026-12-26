@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "prompt": "How does my portable blender compare with the competition on Amazon US?",
+    "expected_output": "Should read the live search page for the competitor set, should read each competitor for the price, the rating, the rating count, the Prime flag and the sponsored flag, should read the reviews of the leaders for the complaints of the category, and should deliver the key findings, the matrix with a strength and a weakness per competitor, the four strategic recommendations and the three next actions. Should say that the price is a snapshot and that the market share stays on the seller's own account.",
+    "assertions": [
+      "Reads the search results as the competitor set",
+      "Reads every competitor for the price, the rating, the rating count, the Prime flag and the sponsored flag",
+      "Reads the reviews of the leaders for the complaints",
+      "Delivers the key findings, the matrix and the four strategic recommendations",
+      "Delivers the three next actions",
+      "States the marketplace, the read date and the number of competitors analysed",
+      "Says that the price is a snapshot of the read date and that the market share was not read"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the product read",
+      "the review read",
+      "the seller account",
+      "the stored snapshots"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Which competitors should I worry about for 'espresso machine' and what are they doing right?",
+    "expected_output": "Should name only the competitors the search page returned, should give the price band and the rating band of the set with the rating count of every row, should quote the complaints of the category with the size of the sample, should name the strength and the weakness of every competitor, and should give the four strategic recommendations and the three next actions.",
+    "assertions": [
+      "Names only the competitors the search results returned",
+      "Gives the price band and the rating band of the set",
+      "Quotes the complaints with the number of reviews the read covered",
+      "Names the key strength and the main weakness of every competitor",
+      "Gives the four strategic recommendations and the three next actions",
+      "Says which gap the listing can close and which it cannot"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the product read",
+      "the review read",
+      "the seller account",
+      "the stored snapshots"
+    ]
+  }
+]

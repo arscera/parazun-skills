@@ -1,0 +1,12 @@
+{
+  "name": "parazun-skills",
+  "description": "Amazon agent skills for AI agents: keyword research, listing optimization and compliance, PPC and Amazon Ads, Buy Box and pricing, reviews and reputation, product research for sellers, FBA inbound and inventory, cross-border selling, and Amazon Associates product research and content creation",
+  "version": "1.0.0",
+  "author": {
+    "name": "Arscera LLC"
+  },
+  "homepage": "https://parazun.com",
+  "repository": "https://github.com/arscera/amazon-skills-research",
+  "license": "MIT",
+  "skills": "./skills"
+}

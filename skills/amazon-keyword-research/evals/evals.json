@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "prompt": "I want to sell portable blenders on Amazon US. Is this a good product to sell?",
+    "expected_output": "Should mine the autocomplete for the seed term, should read the marketplace for the count Amazon reports, the price band, the median rating and the median rating count, should name the brands of the top rows from the product read and say how many rows it read, should read the seasonality with the web search and name the source that answered, should score the four axes with the arithmetic, and should give a compete, test or drop verdict. Should not state a search volume.",
+    "assertions": [
+      "Mines the autocomplete terms for the seed",
+      "Reads the marketplace for the count, the price band, the median rating and the median rating count",
+      "Names the brands of the top rows from the product read, and the number of rows it read",
+      "Reads the seasonality with the web search and names the source that answered",
+      "Scores the four axes and shows the arithmetic",
+      "Gives a compete, test or drop verdict",
+      "Does not state a search volume it did not measure"
+    ],
+    "reads": [
+      "the web search",
+      "the Amazon search",
+      "the product read"
+    ],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "Compare the keyword landscape for 'yoga mat' and 'resistance band' on Amazon US.",
+    "expected_output": "Should run the whole workflow once per keyword, should put the long-tail count, the average price, the brand dominance, the trend direction and the opportunity score side by side, and should name the stronger opportunity with the reason.",
+    "assertions": [
+      "Runs the reads once per keyword and never mixes the two keywords in one band",
+      "Compares the long-tail count, the average price, the brand dominance, the trend direction and the opportunity score",
+      "Names the stronger opportunity and the reason",
+      "States the marketplace and the read date"
+    ],
+    "reads": [
+      "the web search",
+      "the Amazon search"
+    ],
+    "files": []
+  }
+]

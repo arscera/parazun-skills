@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "prompt": "Set up a price watch on three competitor ASINs and tell me what to do when they move.",
+    "expected_output": "Should read the current price of every watched ASIN in one bulk read, should read the offers of an ASIN before it names a competitor price, should define the watch with the signal and the action for each, should write the dynamic pricing rules with the floor, the cap, the escape and the review date, and should record the baseline with its timestamp.",
+    "assertions": [
+      "Reads the current price of every watched ASIN in one bulk read",
+      "Reads the offers of an ASIN before it names the price of another seller",
+      "Defines the watch with the signal and the action for each",
+      "Writes the rules with the floor, the cap, the escape and the review date",
+      "Records the baseline with the timestamp"
+    ],
+    "reads": ["the summary read", "the offer read"],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "A competitor dropped their price by 20 percent. Is that a promotion or a price cut?",
+    "expected_output": "Should read the promotion evidence of the day and the snapshots the operator stored, should say whether the movement is a promotion or a permanent cut, should name the window the comparison covers, and should report the finding and what it means for the rule.",
+    "assertions": [
+      "Reads the promotion evidence, not only the price",
+      "Compares the price with the stored snapshots and names the window",
+      "Distinguishes a promotion from a permanent price cut",
+      "Reports the finding and what it means for the rule"
+    ],
+    "reads": ["the summary read", "the deal read", "the stored snapshots"],
+    "files": []
+  },
+  {
+    "id": 3,
+    "prompt": "My product lost the Buy Box to a seller who is 8 percent cheaper. What happened and what do I do?",
+    "expected_output": "Should read the offers of the product, should say that no read names the Buy Box holder and that the holder, the win rate and the eligibility factors come from the seller's own account, should report the gap between the price and the lowest offer the read carries, and should write the recovery rule with its floor, its cap and its review date.",
+    "assertions": [
+      "Reads the offers of the product and reports the gap to the lowest offer",
+      "Says that the Buy Box holder is in no read and names the seller's own account",
+      "Writes the recovery rule with the floor, the cap and the review date"
+    ],
+    "reads": ["the offer read", "the seller account"],
+    "files": []
+  }
+]

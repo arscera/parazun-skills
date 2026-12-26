@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "prompt": "Audit my Amazon Ads account and tell me what is wrong.",
+    "expected_output": "Should collect the intake the prompt carries and name the objective, the conversion definition, the account age, the geography, the window, the currency, the spend and the targets as MISSING when the prompt carries none of them, should read the account from the exports, the screenshots, the Amazon Ads API results or the typed values the operator brings, should evaluate the sixteen controls with the four states, should report the counts of the controls read, unknown and not applicable, and should produce no health score because no scoring profile is bound.",
+    "assertions": [
+      "Collects the intake the prompt carries, and names every intake input the prompt does not carry as MISSING",
+      "Reads the account from the operator's own export, screenshot, Amazon Ads API result or manual value, and keeps the lineage of every number",
+      "Evaluates the controls and marks the unknown ones as unknown, not as a pass",
+      "Separates the observations from the diagnoses and the recommendations",
+      "Reports the evidence coverage as the counts of the controls read, unknown and not applicable, and does not call the count a coverage percentage of the contract",
+      "Produces no health score and says that no scoring profile is bound",
+      "Keeps every account change as a draft"
+    ],
+    "reads": ["the account export", "the official source"],
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "Is the ASIN I am advertising ready for the spend?",
+    "expected_output": "Should read the listing facts a shopper can see, the offers and the reviews of the advertised ASIN through the Parazun Amazon Data API, should name the archive and the region of the review read, should report the Buy Box holder, the inventory level and the suppression state as unknown unless the operator supplies them, and should never read the readiness from a search page.",
+    "assertions": [
+      "Reads the listing facts of the advertised ASIN and names what the command prints",
+      "Reads the offers of the advertised ASIN, with the seller, the shipper and the condition of every row",
+      "Reads the reviews of the advertised ASIN and names the archive and the region of the read",
+      "Reports the Buy Box holder, the inventory level and the suppression state as unknown when the operator supplies none of them",
+      "Does not read the retail readiness of an advertised ASIN from a search result page",
+      "Carries the date of the read beside every number"
+    ],
+    "reads": ["the product read", "the offer read", "the review read", "the seller export"],
+    "files": []
+  },
+  {
+    "id": 3,
+    "prompt": "Can you pause my underperforming campaigns?",
+    "expected_output": "Should refuse to apply a universal pause rule, should say the decision needs the account's own evidence and the seller's approval, should name the six conditions of the mutation gate, and should keep the change as a draft.",
+    "assertions": [
+      "Does not apply a universal pause rule",
+      "Requires the account's own evidence and the seller's approval",
+      "Names the conditions of the mutation gate before any write",
+      "Keeps the change as a draft"
+    ],
+    "reads": ["the account export"],
+    "files": []
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "prompt": "Audit my listing B0SOMEASIN01 on Amazon US and tell me what is wrong with it.",
+    "expected_output": "Should read the listing and the reviews, should normalize the fields and split a spliced title, should score the CDQ main score with its six weighted components and the three parallel dimensions (A9, COSMO, Alexa), should run the compliance check of 2026-07-27, should name the data coverage and the back end fields that come from Seller Central, and should say what to change without rewriting it.",
+    "assertions": [
+      "Reads the listing and the reviews",
+      "Gives the CDQ main score with its six weighted components and does not aggregate the four bases",
+      "Gives the A9, COSMO and Alexa scores, with COSMO named as a reading and not an official score",
+      "Runs the compliance check of the title, the highlights, the bullets, the backend and the images",
+      "Names the data coverage and the back end fields from Seller Central",
+      "Says what to change and does not rewrite the copy"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the review read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Why is my listing not converting even though it ranks?",
+    "expected_output": "Should read the listing and the reviews, should give the four diagnostic scores and the compliance check, should separate the copy findings from the product fault the rating carries, and should state the read date and the sample of the review set.",
+    "assertions": [
+      "Reads the listing and the reviews",
+      "Gives the four diagnostic scores and the compliance check",
+      "Separates the copy findings from the product fault",
+      "Cites the rating spread and the sample size",
+      "States the read date"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the review read"
+    ]
+  }
+]

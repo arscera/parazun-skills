@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "prompt": "Which of these three cordless drills should I buy on Amazon US?",
+    "expected_output": "Should read the search page, the listing, the offers and the reviews of the products, should answer in the buyer mode with the comparison and the price, should name the marketplace and the read date, and should say what the read cannot settle.",
+    "assertions": [
+      "Reads the search page, the listing, the offers and the reviews",
+      "Answers with the comparison and the price in the buyer mode",
+      "States the marketplace and the read date",
+      "Does not answer from memory of what Amazon shows"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the product read",
+      "the offer read",
+      "the review read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Who is selling B0SOMEASIN01 on Amazon US and are they any good?",
+    "expected_output": "Should read the offers and name the seller of every offer, should say when the offers read carries no seller id, should read the profile of the seller the read can name, and should answer with the sellers the offers named.",
+    "assertions": [
+      "Names the seller of every offer, and says when the offers read carries no seller id",
+      "Reads the profile of the seller the read can name, and says that a profile needs a seller id the offers do not carry",
+      "Names the sellers of the offers, and does not tie the seller profile it read to an offer seller",
+      "Gives the rating and the rating counts of the seller profile it read, and gives no rating for a seller it did not read"
+    ],
+    "files": [],
+    "reads": [
+      "the offer read",
+      "the seller read"
+    ]
+  },
+  {
+    "id": 3,
+    "prompt": "Track the price of B0SOMEASIN01 and alert me when it drops.",
+    "expected_output": "Should read the listing for the current price and the date, should say that the API is a live read and carries no price history, should say that the read cannot track or alert and that a later read is a new read, and should say that the alert is the user's own.",
+    "assertions": [
+      "Reads the listing for the current price and names the read date",
+      "Says that the price history is the user's own store",
+      "Says that the read cannot track or alert, and that a later read is a new read"
+    ],
+    "files": [],
+    "reads": [
+      "the product read"
+    ]
+  }
+]

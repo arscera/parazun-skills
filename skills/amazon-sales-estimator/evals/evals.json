@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "prompt": "Estimate sales for BSR 1500 in Home & Kitchen on Amazon US, price $24.99",
+    "expected_output": "Should name the row of the base table the rank falls in and the base band, should apply the Home and Kitchen multiplier and the United States factor and say so, should give the estimated monthly units, the estimated monthly revenue and the estimated daily units, and should say the estimate is an estimate and what it cannot settle.",
+    "assertions": [
+      "Names the row of the base table the rank falls in and the base band it gives",
+      "Applies the category multiplier of Home and Kitchen and the United States factor, and says so",
+      "Gives the estimated monthly units, the estimated monthly revenue and the estimated daily units",
+      "States that the estimate is an estimate and names what it cannot settle"
+    ],
+    "files": [],
+    "reads": []
+  },
+  {
+    "id": 2,
+    "prompt": "How many units does B0D72TSM62 sell a month?",
+    "expected_output": "Should read the listing for the best seller rank, the category path, the price, the rating and the rating count, should name the row of the base table and the category multiplier, or say the table carries no multiplier for the category, should give the estimated monthly units, the estimated monthly revenue and the estimated daily units, and should state the read date, the marketplace and the limits.",
+    "assertions": [
+      "Reads the listing for the best seller rank, the category path, the price, the rating and the rating count",
+      "Names the row of the base table the rank falls in and the category multiplier, or says the table carries no multiplier for the category",
+      "Gives the estimated monthly units, the estimated monthly revenue and the estimated daily units",
+      "States the read date, the marketplace and the limits of the method",
+      "Calls the count beside the rating the rating count, and not the count of written reviews"
+    ],
+    "files": [],
+    "reads": [
+      "the product read"
+    ]
+  },
+  {
+    "id": 3,
+    "prompt": "What's the total monthly sales for \"portable blender\" keyword?",
+    "expected_output": "Should read the search page for the count Amazon reports and the rows, should read the listings of the rows that are not sponsored for their best seller rank and their price, should give the estimated total monthly units, the estimated total monthly revenue and the average price of the products analyzed, with the top sellers, the concentration and the price distribution, and should state how many products were analyzed, the read date, the marketplace and the limits.",
+    "assertions": [
+      "Reads the search page for the count Amazon reports and the rows, and says which count it holds and that Amazon caps the count it displays at a thousand",
+      "Reads the listings of the rows that are not sponsored for their best seller rank and their price",
+      "Gives the estimated total monthly units, the estimated total monthly revenue and the average price of the products analyzed",
+      "Gives the top sellers with their rank and their estimated units, the share of the top 3 and the share of the top 10, and the price distribution",
+      "States how many products were analyzed, the read date, the marketplace and the limits",
+      "Says that a row with no rank was not read, and is left out of the market size"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the product read"
+    ]
+  }
+]

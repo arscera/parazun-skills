@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "prompt": "Customers can see my listing but they cannot buy it. Why?",
+    "expected_output": "Should test already buyable first, then the valid offer, then the complete product, then the inventory, in that order, with the listing status and the stock position of the Amazon Selling Partner API, should name the condition the live offer list rules out and the conditions that stay unread on the Amazon Selling Partner API, should report the state with the evidence, and should either draft the offer fix or route the inventory and the product data.",
+    "assertions": [
+      "Tests already buyable first, then the valid offer, then the complete product, then the inventory, in that order, with the listing status and the stock position of the Amazon Selling Partner API",
+      "Names the condition the live offer list rules out, and names the conditions that stay unread on the Amazon Selling Partner API",
+      "Reports the state with the evidence",
+      "Names the next action as a drafted offer fix, an inventory hand-off to the stockout and FBA workflows, or a product data path, and names the Amazon Selling Partner API when the cause is on the seller's own listing"
+    ],
+    "files": [],
+    "reads": ["the seller export"]
+  },
+  {
+    "id": 2,
+    "prompt": "My listing is out of stock on FBA. What should the agent do?",
+    "expected_output": "Should relay the inventory state, should route to the stockout prevention and the FBA inbound workflows, and should not try to manage the stock itself.",
+    "assertions": [
+      "Relays the inventory state without guessing",
+      "Routes to the stockout prevention workflow",
+      "Routes to the FBA inbound workflow",
+      "Does not manage the stock itself"
+    ],
+    "files": []
+  }
+]

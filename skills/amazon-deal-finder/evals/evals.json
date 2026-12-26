@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "prompt": "Which deals should I run this month for my kettles on Amazon US?",
+    "expected_output": "Should read the listing, the offers and the deals of the marketplace, should assess the four deal types with their eligibility and their requirements, should give the depth, the margin and the return with the arithmetic, should name the missing cost lines, and should say that the slot calendar comes from the programme.",
+    "assertions": [
+      "Reads the deals of the marketplace and the listing",
+      "Assesses the four deal types with their requirements",
+      "Gives the depth, the margin and the return with the arithmetic, from the cost lines of the seller's own account",
+      "Names the missing cost lines and says the slot calendar comes from the programme"
+    ],
+    "files": [],
+    "reads": [
+      "the deal read",
+      "the product read",
+      "the seller account"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "How deep can I discount my 29.99 kettle and still make money?",
+    "expected_output": "Should read the listing and the price band of the set, should take the floor and the costs from the seller, should give the deepest discount the floor allows, and should show the return of each depth.",
+    "assertions": [
+      "Reads the listing and the price band of the set",
+      "Takes the floor and the costs from the seller's own account",
+      "Gives the deepest discount the floor of the seller's own account allows",
+      "Shows the return of each depth, from the cost lines of the seller's own account"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the seller account"
+    ]
+  }
+]

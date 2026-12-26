@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "prompt": "Track the rank of B0YOURPRODUCT on Amazon US and tell me what moved.",
+    "expected_output": "Should read the listing and the search page, should keep the best seller rank and the search position apart, should compare with the stored read and name both dates, should deliver the overview, the keyword table and the correlation blocks, and should name the causes the seller has to check.",
+    "assertions": [
+      "Reads the listing and the search page",
+      "Keeps the best seller rank and the search position apart",
+      "Compares with the stored read and names both dates",
+      "Delivers the overview and the keyword table with the position distribution bands",
+      "Names the factors the seller has to check"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the Amazon search",
+      "the stored snapshots"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "My best seller rank is falling but I still rank on page one for my term.",
+    "expected_output": "Should read both ranks, should say that the two ranks move for different reasons, should report the category demand as the thing to check, and should state the read date.",
+    "assertions": [
+      "Reads both ranks",
+      "Says that the two ranks move for different reasons",
+      "Reports the factors to check",
+      "States the read date"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the Amazon search"
+    ]
+  }
+]

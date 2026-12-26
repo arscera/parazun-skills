@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "prompt": "Plan the image set for my stainless steel water bottle.",
+    "expected_output": "Should read the competitor set of the category term and the listing of the product, should deliver the nine blocks of the plan: the header and the strategy block with the customer profile and the customer journey, the seven slots with a brief for each, the mobile and infographic design standards, the competitive table and the differentiation strategy, the A and B testing framework with the four categories and the five metrics, the technical and compliance block, the timeline of four phases, the ROI arithmetic and the next actions.",
+    "assertions": [
+      "Reads the competitor set and the listing",
+      "Gives the seven slots with the objective, the composition, the technical specification and the compliance note of each",
+      "Gives the infographic layout with the 25, 60 and 15 percent proportions",
+      "Gives the competitor table with the strengths, the weaknesses and the opportunity of each row",
+      "Gives the four test categories and the five performance metrics",
+      "Gives the compliance checklist and the timeline of four phases",
+      "Gives the ROI arithmetic and the next actions"
+    ],
+    "files": [],
+    "reads": [
+      "the Amazon search",
+      "the product read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Can my main image have a person holding the bottle?",
+    "expected_output": "Should say no. The main image is the product alone on pure white, and the answer names the suppression risk and offers the person shot in another slot.",
+    "assertions": [
+      "Says the main image is the product alone on pure white",
+      "Names the suppression risk",
+      "Offers the alternative of moving the person shot to another slot"
+    ],
+    "files": [],
+    "reads": []
+  },
+  {
+    "id": 3,
+    "prompt": "My listing has three images. Which seven should I shoot, and in what order?",
+    "expected_output": "Should read the listing and the competitor set, should name the seven slots of the upstream in their order with the job of each, should give the technical specification of the main image, and should name the test that decides whether a new slot stays.",
+    "assertions": [
+      "Reads the listing and the competitor set",
+      "Names the seven slots in order with the job of each",
+      "Gives the technical specification of the main image",
+      "Names the test category and the metric that decides whether a new slot stays"
+    ],
+    "files": [],
+    "reads": [
+      "the product read",
+      "the Amazon search"
+    ]
+  }
+]

@@ -1,0 +1,128 @@
+{
+ "nexscope-ai/Amazon-Skills": {
+  "stars": 903,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-11-11T03:42:47Z",
+  "license_file": "LICENSE",
+  "license_size": 1067
+ },
+ "nexscope-ai/eCommerce-Skills": {
+  "stars": 1534,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-11-11T03:42:39Z",
+  "license_file": "LICENSE",
+  "license_size": 1067
+ },
+ "amzn/selling-partner-agentic-toolkit": {
+  "stars": 52,
+  "spdx": "NOASSERTION",
+  "license_name": "Other",
+  "default_branch": "main",
+  "pushed_at": "2026-11-11T21:22:57Z",
+  "license_file": "LICENSE",
+  "license_size": 571
+ },
+ "AgriciDaniel/claude-ads": {
+  "stars": 11334,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-11-01T21:08:14Z",
+  "license_file": "LICENSE",
+  "license_size": 1085
+ },
+ "Affitor/affiliate-skills": {
+  "stars": 813,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-10-19T19:33:03Z",
+  "license_file": "LICENSE",
+  "license_size": 1064
+ },
+ "buluslan/amazon-listing-doctor": {
+  "stars": 102,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-09-17T08:13:19Z",
+  "license_file": "LICENSE",
+  "license_size": 1072
+ },
+ "clawic/skills": {
+  "stars": 22,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-07-27T08:18:54Z",
+  "license_file": "LICENSE",
+  "license_size": 1071
+ },
+ "samansalari/Amazon-UK-EU-Skillset": {
+  "stars": 0,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-11-14T09:59:23Z",
+  "license_file": "LICENSE",
+  "license_size": 1069
+ },
+ "luotwo/BSC-Amazon-Rufus-Cosmo": {
+  "stars": 32,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-04-16T09:44:45Z",
+  "license_file": "LICENSE",
+  "license_size": 1056
+ },
+ "liangdabiao/ecom-details-image": {
+  "stars": 1810,
+  "spdx": null,
+  "license_name": null,
+  "default_branch": "main",
+  "pushed_at": "2026-11-14T08:23:08Z",
+  "license_file": "",
+  "license_size": 0
+ },
+ "idanbeck/claude-skills": {
+  "stars": 14,
+  "spdx": null,
+  "license_name": null,
+  "default_branch": "main",
+  "pushed_at": "2026-11-09T07:32:01Z",
+  "license_file": "",
+  "license_size": 0
+ },
+ "OneWave-AI/claude-skills": {
+  "stars": 449,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-10-20T01:13:20Z",
+  "license_file": "LICENSE",
+  "license_size": 1067
+ },
+ "modbender/skill-library-mcp": {
+  "stars": 21,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-09-28T11:37:54Z",
+  "license_file": "LICENSE",
+  "license_size": 1087
+ },
+ "coreyhaines31/marketingskills": {
+  "stars": 62641,
+  "spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "pushed_at": "2026-11-25T17:37:26Z",
+  "license_file": "LICENSE",
+  "license_size": 1069
+ }
+}

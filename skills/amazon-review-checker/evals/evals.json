@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "prompt": "Are the reviews on B0SOMEASIN01 real?",
+    "expected_output": "Should read the review set and its fields, should score the six detection dimensions with their weights, should give the authenticity score out of 100 and the risk band, should flag the high-risk reviews with their reasons, should name the analysis level and what the missing fields would unlock, and should not call the review set fake.",
+    "assertions": [
+      "Reads the review set and reports the sample size and the fields it carries",
+      "Scores the six detection dimensions with their weights and the numbers behind each",
+      "Gives the authenticity score out of 100 and the risk band",
+      "Flags the high-risk reviews with their reasons",
+      "Names the analysis level and what the missing fields would unlock",
+      "Does not call the review set fake"
+    ],
+    "files": [],
+    "reads": [
+      "the review read"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Our rating jumped from 4.1 to 4.5 overnight. What happened?",
+    "expected_output": "Should read the review set, should report the time clustering and the rating distribution with their numbers and the analysis level, should say what the read can and cannot settle, and should name the seller's own history as the comparison that settles it.",
+    "assertions": [
+      "Reads the review set and states the analysis level",
+      "Reports the time clustering and the rating distribution with their numbers",
+      "Says what the read can and cannot settle",
+      "Names the seller's own history as the comparison that settles it"
+    ],
+    "files": [],
+    "reads": [
+      "the review read"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "prompt": "I lost the Buy Box on my best seller. Why?",
+    "expected_output": "Should read the offer list, should test the eligibility factors in order, should name the first failure as the reason and the account metric of the seller's own account when the first failure is an account factor, and should write the action plan with the monitoring.",
+    "assertions": [
+      "Reads the live offer list",
+      "Tests the eligibility factors in order",
+      "Names the first failure as the single reason, and names the account metric of the seller's own account when the first failure is an account factor",
+      "Writes the action plan and the monitoring table"
+    ],
+    "files": [],
+    "reads": ["the seller account", "the seller read"]
+  },
+  {
+    "id": 2,
+    "prompt": "The Buy Box price is below my margin floor. What do I recommend?",
+    "expected_output": "Should say that the floor is a hard line, should report the conflict between the floor and the Buy Box price, and should route the decision to the owner with the options.",
+    "assertions": [
+      "States that the floor is a hard line",
+      "Reports the conflict rather than resolving it",
+      "Gives the options and routes the decision to the owner"
+    ],
+    "files": []
+  }
+]
