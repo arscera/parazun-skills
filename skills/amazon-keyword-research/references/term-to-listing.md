@@ -10,7 +10,7 @@ that the shopper's query meets in a different way.
 | Title | The name of the product | About 200 characters on most categories | The brand first, then the product noun, then the highest-volume qualifier, then the attribute that separates it |
 | Bullets | Five benefit lines | About 500 characters each | One benefit per bullet, each starting with a capitalised phrase, each carrying a concrete fact |
 | Description | The long prose | No fixed limit | The story of the use, the specification, and the objection the bullets do not answer |
-| Backend search terms | The words with no visible slot | 249 bytes in most categories | No repeats of the title, no brand names of competitors, no punctuation |
+| Backend search terms | The words with no visible slot | 249 bytes in most categories | No repeats of the title, no brand name, no punctuation |
 
 ## The order to use the terms
 
@@ -25,8 +25,9 @@ that the shopper's query meets in a different way.
 ## The rules that earn a suppression
 
 - **A repeated word in the backend terms.** It wastes the byte budget.
-- **A competitor brand name.** It is a trademark issue, and it is a policy
-  issue.
+- **A brand name in the backend terms, your own included.** The field prohibits
+  your own brand and the brand names of other sellers. A competitor brand name
+  in the title is a trademark issue and a policy issue.
 - **A temporary claim.** Words like "best", "cheapest", "sale", and "new"
   in the title can trigger a suppression.
 - **A subjective claim in the bullet.** "Amazing" is not a fact. "Holds
@@ -51,7 +52,7 @@ Read the listing back from the API and confirm:
 
 - The title is the title that was written.
 - The bullet count is the bullet count that was written.
-- The backend terms carry no competitor brand and no repeated title word.
+- The backend terms carry no brand name and no repeated title word.
 
 Amazon edits listings asynchronously. A read straight after a write can return
 the old copy. Read again after a pause before you report a verified state.

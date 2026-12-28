@@ -2,7 +2,8 @@
 
 The score is 1 to 10. It is the sum of four axis scores, each 1 to 10,
 weighted by the business model. A reader must be able to disagree with one
-axis and recompute, so always show the four numbers.
+axis and recompute, so always show the four numbers. The weighted sum is
+rounded to one decimal, half up.
 
 ## The four axes
 
@@ -75,14 +76,15 @@ A score never rescues these. Report them first and stop.
 
 Portable blender, Amazon.com.
 
-- Demand: 146 terms across the expansion, so 9.
-- Competition: 34 results, median 610 reviews, so 7.
+- Demand: 146 terms across the expansion, so 10.
+- Competition: 34 results, many brands, median 610 reviews, so 6.
 - Price room: median price 24.99 dollars, referral fee about 15 percent, FBA
-  fee about 5 dollars, so margin about 19 percent, so 6.
+  fee about 5 dollars, so margin about 19 percent, so 5.
 - Seasonality: one clear gift peak, so 7.
 
 Weights for a private label brand give
-0.25 x 9 + 0.30 x 7 + 0.30 x 6 + 0.15 x 7 = 7.2, so 7.1 out of 10.
+0.25 x 10 + 0.30 x 6 + 0.30 x 5 + 0.15 x 7 = 2.50 + 1.80 + 1.50 + 1.05 = 6.85,
+which is 6.9 out of 10.
 
 The verdict: test, do not build a business on it. The price room is the
 constraint, not the demand.

@@ -35,8 +35,8 @@ report never presents it as official.
 ## The four scores
 
 **THE A9 SCORE** reads the position of the core keyword, the backend hygiene
-(250 bytes, space separated, no stop word), the attribute completeness and the
-indexable terms.
+(249 bytes, the field of Amazon US, space separated, no stop word), the
+attribute completeness and the indexable terms.
 
 **THE COSMO SCORE** comes from the coverage of the four intent dimensions: the
 concepts the listing covers and the ones it misses.
@@ -52,7 +52,7 @@ report names the questions a seller most needs to answer.
 | The title | 75 characters under the new rule, the core keyword up front, no repeated word, no banned character, no promotional or subjective word |
 | The highlights | 125 characters, at least three comma separated phrases, and the title and the highlights are never spliced on one line |
 | The bullets | five or six, each at most 500 characters, and the preposition heap is waived by the language |
-| The backend search terms | at most 250 bytes, space separated, no stop word |
+| The backend search terms | at most 249 bytes, the length limit the field of Amazon US carries (Seller Central, read 2026-12-28), space separated, no stop word |
 | The images | the defects of the main image set: the size, the watermark, the white background, the square shape |
 | The result | PASS, FAIL or WARN per check, and a non-zero exit for a FAIL |
 

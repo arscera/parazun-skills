@@ -10,7 +10,7 @@ rules that keep a listing readable, indexable, and inside the policy.
 | The title | The name of the product | About 200 characters on most categories | The brand, the product noun, the highest-volume qualifier, the attribute that separates it |
 | The bullets | Five benefit lines | About 500 characters each | One benefit per bullet, each opening with a capitalised phrase, each carrying one concrete fact |
 | The description | The long prose | About 2000 characters on most categories | The use, the specification, and the objection the bullets do not answer |
-| The backend terms | The words with no visible slot | 249 bytes in most categories | No repeat of a title word, no competitor brand, no punctuation |
+| The backend terms | The words with no visible slot | 249 bytes in most categories | No repeat of a title word, no brand name, no punctuation |
 
 ## The title pattern
 
@@ -66,7 +66,7 @@ does not need the keyword stuffing that the backend terms carry.
 ## The backend terms
 
 - No word that already appears in the title, the bullets, or the description.
-- No competitor brand.
+- No brand name, yours included.
 - No punctuation, no "best", no "cheap", no "sale", no subject lines.
 - Lower case, space separated, under 249 bytes.
 

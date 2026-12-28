@@ -44,7 +44,7 @@ Then generate 14 to 18 buyer questions for THIS product across the eight aspects
 
 ### Step 3 - Run the audit of the four bases and the compliance check
 
-Score the four bases with the weights and the rules of `references/listing-bases.md`: the CDQ score from the six components (attributes 30 per cent, title 25, variations 20, images 15, bullets 5, A plus 5), the A9 indexability, the COSMO coverage and the Alexa discoverability. Run the compliance check of 2026-07-27: the title of 75 characters, the highlights of 125 characters in comma phrases, the spliced line, the bullets (five or six, 500 characters each), the backend (250 bytes) and the images, each PASS, FAIL or WARN.
+Score the four bases with the weights and the rules of `references/listing-bases.md`: the CDQ score from the six components (attributes 30 per cent, title 25, variations 20, images 15, bullets 5, A plus 5), the A9 indexability, the COSMO coverage and the Alexa discoverability. Run the compliance check of 2026-07-27: the title of 75 characters, the highlights of 125 characters in comma phrases, the spliced line, the bullets (five or six, 500 characters each), the backend (249 bytes) and the images, each PASS, FAIL or WARN.
 
 ### Step 4 - Read the reviews as the base the listing stands on
 

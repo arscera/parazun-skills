@@ -1,6 +1,6 @@
 ---
 name: amazon-search-optimization
-description: "Amazon search ranking optimisation and the A9 algorithm. Read the listing, the keyword landscape and the ranking of an ASIN, score the four A9 factor families, and deliver the search optimisation strategy with its keyword table, its title and backend allocation over 250 bytes, its five bullets and four description paragraphs, its indexing health, its conversion and click levers, its competitive table, its twelve week timeline and its ROI arithmetic. Use it when the user asks about Amazon SEO, the A9 algorithm, search ranking, or product discoverability."
+description: "Amazon search ranking optimisation and the A9 algorithm. Read the listing, the keyword landscape and the ranking of an ASIN, score the four A9 factor families, and deliver the search optimisation strategy with its keyword table, its title and backend allocation over 249 bytes, its five bullets and four description paragraphs, its indexing health, its conversion and click levers, its competitive table, its twelve week timeline and its ROI arithmetic. Use it when the user asks about Amazon SEO, the A9 algorithm, search ranking, or product discoverability."
 metadata:
   version: 1.0.0
   source_repo: nexscope-ai/Amazon-Skills
@@ -40,7 +40,7 @@ Read the current position of the ASIN for the target keyword, the result count, 
 
 ### Step 2 - The keyword strategy and the technical SEO
 
-Write the primary keyword table with the volume, the rank, the competition, the difficulty and the opportunity score, the title optimisation framework, the backend keyword allocation over 250 bytes, the five bullets and the four description paragraphs, and the technical SEO blocks: the category and the browse node, the indexing health report and the advanced techniques.
+Write the primary keyword table with the volume, the rank, the competition, the difficulty and the opportunity score, the title optimisation framework, the backend keyword allocation over 249 bytes, the five bullets and the four description paragraphs, and the technical SEO blocks: the category and the browse node, the indexing health report and the advanced techniques.
 
 ### Step 3 - The performance, the competition and the timeline
 
@@ -51,7 +51,7 @@ Write the conversion and click-through levers, the engagement plan, the competit
 ```text
 The header: the ASIN, the current ranking, the target and the timeline
 The current search performance: the ranking assessment and the A9 factor analysis on the four families
-The keyword table and the title optimisation framework, the backend allocation over 250 bytes, the five bullets and the four description paragraphs
+The keyword table and the title optimisation framework, the backend allocation over 249 bytes, the five bullets and the four description paragraphs
 The technical SEO: the category and browse node, the indexing health report, the advanced techniques
 The performance and the conversion levers, the engagement plan
 The competitive table and the market positioning
@@ -71,7 +71,7 @@ The advanced strategies, the limitations and the next actions
 
 - **The relevance is 40 per cent, the performance 35, the satisfaction 20 and the authority 5.**
 - **The report opens with the ASIN, the current ranking, the target and the timeline.**
-- **The backend allocation is 250 bytes over the five groups.** The category terms, the alternative spellings, the competitor terms, the long-tail terms and the seasonal terms.
+- **The backend allocation is 249 bytes over four groups.** The category terms, the alternative spellings, the long-tail terms and the seasonal terms. A brand name is out.
 - **The content plan writes five bullets and four description paragraphs.**
 - **The indexing health counts the indexed, the partial and the not indexed.**
 - **The timeline has four phases over twelve weeks.**

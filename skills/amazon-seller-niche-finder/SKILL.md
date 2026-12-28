@@ -33,7 +33,7 @@ Map the category before you name a niche. Read the subcategories of the main cat
 python3 <skill>/scripts/niche.py "home and garden" --marketplace us --heads 3
 ```
 
-The read returns the term set with its count, and the search page of every head term: the result count, the price band, the median rating, the median rating count and the brands. Save both, and name the candidate niches you will score.
+The read returns the term set with its count, and the search page of every head term: the result count, the price band, the median rating and the median rating count. A search row carries no brand, so the brands of the leaders come from the competitor read of Step 3. The head terms are the seed and the first terms of the sorted set, and the set is sorted alphabetically, so they are not a ranking. Save both, and name the candidate niches you will score.
 
 ### Step 2 - Validate the demand of every candidate
 
@@ -114,9 +114,9 @@ The limitations: the demand estimate is an indirect signal, the competition read
 | --- | --- |
 | The subcategories of the category, the demographic segments, the community, the content, the trend, the wholesale cost, the fees, the market size, the growth and the cross-platform products | The web search |
 | The long-tail terms of the category and the search suggestions of a niche | The completion endpoint of the marketplace, read by the shared module of this collection. It is not a Parazun read |
-| The result count, the price range, the ratings, the rating counts and the brands of a niche term | Parazun Amazon Data API, `GET /search` |
+| The result count, the price range, the ratings and the rating counts of a niche term | Parazun Amazon Data API, `GET /search` |
 | The complaints and the missing features of the niche | Parazun Amazon Data API, `GET /product/reviews`. The US region answers from the 2023 archive |
-| The listing of every competitor the search returns | Parazun Amazon Data API, `GET /product` |
+| The listing of every competitor the search returns, and the brand of each | Parazun Amazon Data API, `GET /product` |
 | The reviews of today and of every other region | The page read |
 
 ## Quickstart

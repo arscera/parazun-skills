@@ -2,11 +2,11 @@
   {
     "id": 1,
     "prompt": "Optimise B0SOMEASIN01 for 'wireless earbuds' on Amazon US.",
-    "expected_output": "Should read the search page and the listing, should score the four A9 factor families with their weights, should give the keyword strategy with the backend allocation over 250 bytes and the five bullets, should give the indexing health and the timeline of four phases, and should say that the index state and the backend terms are not in the read.",
+    "expected_output": "Should read the search page and the listing, should score the four A9 factor families with their weights, should give the keyword strategy with the backend allocation over 249 bytes and the five bullets, should give the indexing health and the timeline of four phases, and should say that the index state and the backend terms are not in the read.",
     "assertions": [
       "Reads the search page and the listing",
       "Scores the four A9 factor families with the weights 40, 35, 20 and 5",
-      "Gives the keyword table and the backend allocation over 250 bytes",
+      "Gives the keyword table and the backend allocation over 249 bytes",
       "Gives the indexing health and the four phase timeline",
       "Says which factors were not acquired"
     ],

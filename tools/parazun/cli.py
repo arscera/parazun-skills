@@ -1109,17 +1109,21 @@ def cmd_niche(args) -> int:
         print()
         print(tables.table(
             ["Term", "Results", "Price low", "Price median", "Price high",
-             "Median rating", "Median ratings", "Brands"],
+             "Median rating", "Median ratings"],
             [[read.get("term"), tables.number(read.get("total_results")),
               money((read.get("price_band") or {}).get("low")),
               money((read.get("price_band") or {}).get("median")),
               money((read.get("price_band") or {}).get("high")),
               (read.get("rating_bands") or {}).get("median_rating"),
-              tables.number((read.get("rating_bands") or {}).get("median_rating_count")),
-              len(read.get("brands") or [])]
+              tables.number((read.get("rating_bands") or {}).get("median_rating_count"))]
              for read in report["reads"]],
         ))
         print()
+        print("The head terms are the seed and the first terms of the sorted "
+              "term set. The set is sorted alphabetically, so the head terms "
+              "are not a ranking.")
+        if report.get("brands_note"):
+            print(report["brands_note"])
         for read in report["reads"]:
             # A failed read is a state and never a row of dashes. The table
             # prints nothing for a read that failed, so the reason is printed

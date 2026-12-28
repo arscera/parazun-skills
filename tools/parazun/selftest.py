@@ -1287,6 +1287,42 @@ class _FakeArgs:
     min_reviews = 1
 
 
+def check_niche_read_carries_no_brand():
+    """The niche read carries no brand set, whatever the search rows carry.
+
+    A search row carries no brand, so a read that derived a brand set from the
+    rows reported an empty set, and an empty set reads as a page that holds no
+    brands. The read names the state instead.
+    """
+    from parazun import autocomplete, reads
+
+    class _Api:
+        def search(self, term, region="US", **extra):
+            return {"results": [
+                        {"position": 1, "asin": "B0TESTASIN1",
+                         "title": "a kettle", "brand": "A Brand",
+                         "price": {"amount": 19.99, "currency": "USD"},
+                         "reviews": {"avg_rating": 4.5, "num_ratings": 1204}}],
+                    "result_stats": {"keyword": term, "total_results": 42}}
+
+    original = autocomplete.mine
+    autocomplete.mine = lambda seed, domain, market_id, timeout=15: [
+        seed, "a kettle"]
+    try:
+        report = reads.niche_read(_Api(), "kettle", "amazon.com",
+                                  "ATVPDKIKX0DER", "US", 3)
+    finally:
+        autocomplete.mine = original
+
+    check("the niche read carries no brand set",
+          "brands" not in report
+          and all("brands" not in row for row in report["reads"]),
+          json.dumps(report)[:400])
+    check("the niche read names the state of the brand set",
+          "carries no brand" in (report.get("brands_note") or ""),
+          str(report.get("brands_note")))
+
+
 def main() -> int:
     with tempfile.TemporaryDirectory() as raw:
         root = Path(raw)
@@ -1886,6 +1922,9 @@ def main() -> int:
 
         # -- every reader of the count says which count it prints -------
         check_count_note_readers()
+
+        # -- the niche read carries no brand set -------------------------
+        check_niche_read_carries_no_brand()
 
         # -- the states of the shared print path -------------------------
         check_shared_print_states()

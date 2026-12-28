@@ -261,7 +261,7 @@ is fine, and the listing competes on a thin history.
         "steps": [
             {
                 "title": "Step 1 - Map the category and name the candidate niches",
-                "body": "Map the category before you name a niche. Read the subcategories of the main category, the long-tail terms the marketplace returns for the seed, the pain points the buyers of the category report, and the demographic segments that buy it. The first three are the candidate niches, and the fourth is the segment a niche can serve.\n\n```bash\npython3 <skill>/scripts/niche.py \"home and garden\" --marketplace us --heads 3\n```\n\nThe read returns the term set with its count, and the search page of every head term: the result count, the price band, the median rating, the median rating count and the brands. Save both, and name the candidate niches you will score.",
+                "body": "Map the category before you name a niche. Read the subcategories of the main category, the long-tail terms the marketplace returns for the seed, the pain points the buyers of the category report, and the demographic segments that buy it. The first three are the candidate niches, and the fourth is the segment a niche can serve.\n\n```bash\npython3 <skill>/scripts/niche.py \"home and garden\" --marketplace us --heads 3\n```\n\nThe read returns the term set with its count, and the search page of every head term: the result count, the price band, the median rating and the median rating count. A search row carries no brand, so the brands of the leaders come from the competitor read of Step 3. The head terms are the seed and the first terms of the sorted set, and the set is sorted alphabetically, so they are not a ranking. Save both, and name the candidate niches you will score.",
                 "command": "python3 <skill>/scripts/niche.py \"home and garden\" --marketplace us --heads 3",
             },
             {
@@ -321,9 +321,9 @@ is fine, and the listing competes on a thin history.
         "data_sources": [
             ["The subcategories of the category, the demographic segments, the community, the content, the trend, the wholesale cost, the fees, the market size, the growth and the cross-platform products", "The web search"],
             ["The long-tail terms of the category and the search suggestions of a niche", "The completion endpoint of the marketplace, read by the shared module of this collection. It is not a Parazun read"],
-            ["The result count, the price range, the ratings, the rating counts and the brands of a niche term", "Parazun Amazon Data API, `GET /search`"],
+            ["The result count, the price range, the ratings and the rating counts of a niche term", "Parazun Amazon Data API, `GET /search`"],
             ["The complaints and the missing features of the niche", "Parazun Amazon Data API, `GET /product/reviews`. The US region answers from the 2023 archive"],
-            ["The listing of every competitor the search returns", "Parazun Amazon Data API, `GET /product`"],
+            ["The listing of every competitor the search returns, and the brand of each", "Parazun Amazon Data API, `GET /product`"],
             ["The reviews of today and of every other region", "The page read"],
         ],
         "references": [
@@ -394,12 +394,15 @@ The overall score is the weighted average of the seven factors, to one decimal.
 - 3-4: 10 to 15 per cent, competitive pricing
 - 1-2: under 10 per cent, a race to the bottom
 
-**Market Size**
+**Market Size (1-10)**
 
-- a mega niche: 10 million dollars a year or more
-- a solid niche: 1 to 10 million dollars a year
-- a small niche: 100 thousand to 1 million dollars a year
-- a micro niche: under 100 thousand dollars a year
+- 9-10: a mega niche, 10 million dollars a year or more
+- 7-8: a solid niche, 1 to 10 million dollars a year
+- 5-6: a small niche, 100 thousand to 1 million dollars a year
+- 3-4: a micro niche, under 100 thousand dollars a year
+
+A market size that was not read is MISSING and never a score, and the report
+names the source of the estimate.
 
 **Growth Trajectory, Entry Barriers and Trend Sustainability** are scored 1 to
 10 in the same direction, where 10 is the most favourable. State the read that
@@ -427,7 +430,7 @@ value a report replaces with its own read.
 | Market Demand | 154 terms the marketplace suggests for the category seed | 6 |
 | Competition Level | the search page returned 56,742 results, the median rating count of the three leaders is 3,500 | 4 |
 | Profit Potential | the price band of the sample runs 20.96 to 69.99, and the cost of the goods and the fees come from the web search | 5 |
-| Market Size | the estimate of the source the report names | 5 |
+| Market Size | the estimate of the source the report names, a small niche of 100 thousand to 1 million dollars a year | 5 |
 | Growth Trajectory | the trend the report names | 5 |
 | Entry Barriers | the leaders hold 14,731 and 3,501 ratings, and the third row holds 9 | 3 |
 | Trend Sustainability | the persistence of the pain point and the repeat purchase pattern | 5 |

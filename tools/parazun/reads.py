@@ -13,6 +13,13 @@ from .browser.driver import BrowserError
 from .parazun_api import (ParazunError, browser_pages, DEFAULT_MIN_REVIEWS,
                           is_missing_asin)
 
+# The state of the brand set of a head term. A search row carries no brand, so
+# a read that reported an empty brand set would state that the page holds no
+# brands, which is a fact about the market the read never measured.
+BRANDS_NOTE = ("A search row carries no brand, so this read carries no brand "
+               "set. The brand of a row is read one product at a time with "
+               "the product read.")
+
 
 def _leader_rows(body, limit: int) -> list[dict]:
     return analysis.top_rows(body, limit=limit)
@@ -149,7 +156,16 @@ def competitor_reviews(api, asins: list[str], region: str,
 
 def niche_read(api, seed: str, domain: str, market_id: str, region: str,
                heads: int = 3) -> dict:
-    """The term set of a seed, and the search page of every head term."""
+    """The term set of a seed, and the search page of every head term.
+
+    A search row carries no brand, so this read carries no brand set: the
+    brand of a row is a fact of the product read, and a read that reported an
+    empty brand set would state that the page holds no brands. The report
+    carries the note instead, and the command prints it.
+
+    The head terms are the seed and the first terms of the sorted set. The set
+    is sorted alphabetically, so the head terms are not a ranking.
+    """
     from . import autocomplete
 
     terms = autocomplete.mine(seed, domain, market_id)
@@ -175,10 +191,9 @@ def niche_read(api, seed: str, domain: str, market_id: str, region: str,
             "stats": stats,
             "price_band": prices,
             "rating_bands": reviews,
-            "brands": sorted({row.get("brand") for row in rows if row.get("brand")}),
         })
     return {"seed": seed, "region": region, "term_count": len(terms),
-            "terms": terms, "reads": reads}
+            "terms": terms, "reads": reads, "brands_note": BRANDS_NOTE}
 
 
 def trending_read(api, node_id: int, region: str, with_deals: bool = True) -> dict:

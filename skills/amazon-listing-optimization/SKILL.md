@@ -110,8 +110,8 @@ Write four blocks, in this order.
    superlative.
 3. **Description.** The use, the specification, and the objection the bullets
    do not answer.
-4. **Backend search terms.** The words with no visible slot. No competitor
-   brand, no repeat of a title word, no punctuation.
+4. **Backend search terms.** The words with no visible slot. No brand name,
+   yours included, no repeat of a title word, no punctuation.
 
 ### Step A6 - Report the keyword coverage
 

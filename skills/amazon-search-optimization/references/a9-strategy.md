@@ -8,6 +8,7 @@
 - The technical and indexing blocks
 - The timeline and the ROI
 - The limitations
+- What the field documentation changed
 - Where each rule comes from
 
 ## The A9 factor model and its weights
@@ -29,7 +30,7 @@ read as `not acquired` rather than as a zero.
 | --- | --- |
 | the header | the ASIN, the current ranking for the primary keyword, the target and the timeline |
 | the current search performance | the ranking assessment (the primary keywords with the page and the position, the search visibility score out of 100, the indexed keywords of the target count, the competitive position, the estimated monthly traffic) and the A9 factor analysis on the four families |
-| the keyword strategy | the primary keyword table (the volume, the current rank, the competition, the difficulty out of 10 and the opportunity score out of 100), the title optimisation framework (the current title with its length, the optimised title, the key changes and the expected impact), the backend keyword allocation over 250 bytes (the category terms, the alternative spellings, the competitor terms, the long-tail terms and the seasonal terms), the five bullets and the four description paragraphs |
+| the keyword strategy | the primary keyword table (the volume, the current rank, the competition, the difficulty out of 10 and the opportunity score out of 100), the title optimisation framework (the current title with its length, the optimised title, the key changes and the expected impact), the backend keyword allocation over 249 bytes (the category terms, the alternative spellings, the long-tail terms and the seasonal terms), the five bullets and the four description paragraphs |
 | the technical SEO and the indexing | the category and the browse node optimisation, the indexing health report (the indexed, the partially indexed and the not indexed keywords, the crawlability of the title, the bullets and the backend, and the image ALT text, the A plus content and the brand store), the competitor gap, the long-tail, the voice search and the seasonal keywords |
 | the performance and the conversion | the conversion rate against the category benchmark, the click-through rate, the image, the title test and the price position, and the engagement (the session duration, the review generation and the Q and A) |
 | the competitive strategy | the competitor table (the primary keywords, the ranking strategy, the strengths, the vulnerabilities and the counter strategy) and the market positioning (the unique value proposition, the keyword differentiation and the authority building) |
@@ -42,10 +43,13 @@ read as `not acquired` rather than as a zero.
 **THE TITLE OPTIMISATION FRAMEWORK** names the current title with its
 character count, the optimised title, the key changes and the expected impact.
 
-**THE BACKEND KEYWORD ALLOCATION** splits 250 bytes across the five groups:
-the primary category terms, the alternative spellings, the competitor terms,
-the long-tail opportunities and the seasonal terms. The byte count of the
-allocation is the limit the backend field carries.
+**THE BACKEND KEYWORD ALLOCATION** splits 249 bytes across four groups:
+the primary category terms, the alternative spellings, the long-tail
+opportunities and the seasonal terms. The byte count of the allocation is the
+limit the field of Amazon US carries (Seller Central, read 2026-12-28), and a
+field over the limit is ignored by Amazon Search. A brand name is out, your
+own brand included: the field prohibits your brand and the brand names of
+other sellers.
 
 **THE CONTENT PLAN** writes the five bullets (the primary keyword, the
 secondary keyword, the long-tail, the search intent and the authority) and the
@@ -85,13 +89,27 @@ automated tracking, the competitive intelligence is manual research, the
 performance optimisation is a manual factor assessment, and the keyword
 research is limited to the basic tools.
 
+## What the field documentation changed
+
+"Keyword attributes explained" (Seller Central, US, read 2026-12-28) and "Use
+search terms effectively" (Seller Central, US, read 2026-12-28) were read
+against the rules of this skill, and the backend allocation changed:
+
+- **The budget.** The default is 249 bytes and not 250, because the field of
+  Amazon US has a length limit of 249 bytes and a field over the limit is
+  ignored by Amazon Search.
+- **The brands.** The field prohibits your own brand as well as the brand
+  names of other sellers, so the competitor terms group is out and the four
+  groups are the category terms, the alternative spellings, the long-tail
+  terms and the seasonal terms.
+
 ## Where each rule comes from
 
 | The rule | Stated in | The source | The quote |
 | --- | --- | --- | --- |
 | The relevance is 40 per cent, the performance 35, the satisfaction 20 and the authority 5 | the skill, Rules | the upstream, line 101 | Relevance Factors (40% weight) |
 | The report opens with the ASIN, the current ranking, the target and the timeline | the skill, Rules | the upstream, line 87 | Current Ranking |
-| The backend allocation is 250 bytes over the five groups | the skill, Rules | the upstream, line 142 | Backend Keyword Allocation (250 bytes) |
+| The backend allocation is 249 bytes over four groups | the skill, Rules | the collection, the field documentation of Seller Central, read 2026-12-28 | none |
 | The content plan writes five bullets and four description paragraphs | the skill, Rules | the upstream, line 152 | Bullet Point Enhancement |
 | The indexing health counts the indexed, the partial and the not indexed | the skill, Rules | the upstream, line 175 | Indexing Health Report |
 | The timeline has four phases over twelve weeks | the skill, Rules | the upstream, line 251 | Phase 1: Foundation Optimization (Week 1-2) |

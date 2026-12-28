@@ -51,7 +51,7 @@ Then generate 14 to 18 buyer questions for THIS product across the eight aspects
             },
             {
                 "title": "Step 3 - Run the audit of the four bases and the compliance check",
-                "body": "Score the four bases with the weights and the rules of `references/listing-bases.md`: the CDQ score from the six components (attributes 30 per cent, title 25, variations 20, images 15, bullets 5, A plus 5), the A9 indexability, the COSMO coverage and the Alexa discoverability. Run the compliance check of 2026-07-27: the title of 75 characters, the highlights of 125 characters in comma phrases, the spliced line, the bullets (five or six, 500 characters each), the backend (250 bytes) and the images, each PASS, FAIL or WARN.",
+                "body": "Score the four bases with the weights and the rules of `references/listing-bases.md`: the CDQ score from the six components (attributes 30 per cent, title 25, variations 20, images 15, bullets 5, A plus 5), the A9 indexability, the COSMO coverage and the Alexa discoverability. Run the compliance check of 2026-07-27: the title of 75 characters, the highlights of 125 characters in comma phrases, the spliced line, the bullets (five or six, 500 characters each), the backend (249 bytes) and the images, each PASS, FAIL or WARN.",
             },
             {
                 "title": "Step 4 - Read the reviews as the base the listing stands on",
@@ -149,8 +149,8 @@ report never presents it as official.
 ## The four scores
 
 **THE A9 SCORE** reads the position of the core keyword, the backend hygiene
-(250 bytes, space separated, no stop word), the attribute completeness and the
-indexable terms.
+(249 bytes, the field of Amazon US, space separated, no stop word), the
+attribute completeness and the indexable terms.
 
 **THE COSMO SCORE** comes from the coverage of the four intent dimensions: the
 concepts the listing covers and the ones it misses.
@@ -166,7 +166,7 @@ report names the questions a seller most needs to answer.
 | The title | 75 characters under the new rule, the core keyword up front, no repeated word, no banned character, no promotional or subjective word |
 | The highlights | 125 characters, at least three comma separated phrases, and the title and the highlights are never spliced on one line |
 | The bullets | five or six, each at most 500 characters, and the preposition heap is waived by the language |
-| The backend search terms | at most 250 bytes, space separated, no stop word |
+| The backend search terms | at most 249 bytes, the length limit the field of Amazon US carries (Seller Central, read 2026-12-28), space separated, no stop word |
 | The images | the defects of the main image set: the size, the watermark, the white background, the square shape |
 | The result | PASS, FAIL or WARN per check, and a non-zero exit for a FAIL |
 
@@ -857,7 +857,7 @@ copy and the image and A plus creative plan.
         "source_license": "MIT",
         "target_customer": "Amazon 3P sellers",
         "question": "How do I win the search for my term",
-        "description": "Amazon search ranking optimisation and the A9 algorithm. Read the listing, the keyword landscape and the ranking of an ASIN, score the four A9 factor families, and deliver the search optimisation strategy with its keyword table, its title and backend allocation over 250 bytes, its five bullets and four description paragraphs, its indexing health, its conversion and click levers, its competitive table, its twelve week timeline and its ROI arithmetic. Use it when the user asks about Amazon SEO, the A9 algorithm, search ranking, or product discoverability.",
+        "description": "Amazon search ranking optimisation and the A9 algorithm. Read the listing, the keyword landscape and the ranking of an ASIN, score the four A9 factor families, and deliver the search optimisation strategy with its keyword table, its title and backend allocation over 249 bytes, its five bullets and four description paragraphs, its indexing health, its conversion and click levers, its competitive table, its twelve week timeline and its ROI arithmetic. Use it when the user asks about Amazon SEO, the A9 algorithm, search ranking, or product discoverability.",
         "role": "You are an Amazon search optimisation strategist. You read the listing and the keyword landscape, score the four A9 factor families with the weights of the upstream, and deliver the nine blocks of the strategy. You state a factor you could not read as not acquired.",
         "before_starting": [
             ["The ASIN", "The strategy is for one listing", "Ask; do not guess"],
@@ -891,7 +891,7 @@ Read the current position of the ASIN for the target keyword, the result count, 
             },
             {
                 "title": "Step 2 - The keyword strategy and the technical SEO",
-                "body": "Write the primary keyword table with the volume, the rank, the competition, the difficulty and the opportunity score, the title optimisation framework, the backend keyword allocation over 250 bytes, the five bullets and the four description paragraphs, and the technical SEO blocks: the category and the browse node, the indexing health report and the advanced techniques.",
+                "body": "Write the primary keyword table with the volume, the rank, the competition, the difficulty and the opportunity score, the title optimisation framework, the backend keyword allocation over 249 bytes, the five bullets and the four description paragraphs, and the technical SEO blocks: the category and the browse node, the indexing health report and the advanced techniques.",
             },
             {
                 "title": "Step 3 - The performance, the competition and the timeline",
@@ -901,7 +901,7 @@ Read the current position of the ASIN for the target keyword, the result count, 
         "output_contract": [
             "The header: the ASIN, the current ranking, the target and the timeline",
             "The current search performance: the ranking assessment and the A9 factor analysis on the four families",
-            "The keyword table and the title optimisation framework, the backend allocation over 250 bytes, the five bullets and the four description paragraphs",
+            "The keyword table and the title optimisation framework, the backend allocation over 249 bytes, the five bullets and the four description paragraphs",
             "The technical SEO: the category and browse node, the indexing health report, the advanced techniques",
             "The performance and the conversion levers, the engagement plan",
             "The competitive table and the market positioning",
@@ -912,7 +912,7 @@ Read the current position of the ASIN for the target keyword, the result count, 
         "rules": [
             "**The relevance is 40 per cent, the performance 35, the satisfaction 20 and the authority 5.**",
             "**The report opens with the ASIN, the current ranking, the target and the timeline.**",
-            "**The backend allocation is 250 bytes over the five groups.** The category terms, the alternative spellings, the competitor terms, the long-tail terms and the seasonal terms.",
+            "**The backend allocation is 249 bytes over four groups.** The category terms, the alternative spellings, the long-tail terms and the seasonal terms. A brand name is out.",
             "**The content plan writes five bullets and four description paragraphs.**",
             "**The indexing health counts the indexed, the partial and the not indexed.**",
             "**The timeline has four phases over twelve weeks.**",
@@ -951,6 +951,7 @@ Read the current position of the ASIN for the target keyword, the result count, 
 - The technical and indexing blocks
 - The timeline and the ROI
 - The limitations
+- What the field documentation changed
 - Where each rule comes from
 
 ## The A9 factor model and its weights
@@ -972,7 +973,7 @@ read as `not acquired` rather than as a zero.
 | --- | --- |
 | the header | the ASIN, the current ranking for the primary keyword, the target and the timeline |
 | the current search performance | the ranking assessment (the primary keywords with the page and the position, the search visibility score out of 100, the indexed keywords of the target count, the competitive position, the estimated monthly traffic) and the A9 factor analysis on the four families |
-| the keyword strategy | the primary keyword table (the volume, the current rank, the competition, the difficulty out of 10 and the opportunity score out of 100), the title optimisation framework (the current title with its length, the optimised title, the key changes and the expected impact), the backend keyword allocation over 250 bytes (the category terms, the alternative spellings, the competitor terms, the long-tail terms and the seasonal terms), the five bullets and the four description paragraphs |
+| the keyword strategy | the primary keyword table (the volume, the current rank, the competition, the difficulty out of 10 and the opportunity score out of 100), the title optimisation framework (the current title with its length, the optimised title, the key changes and the expected impact), the backend keyword allocation over 249 bytes (the category terms, the alternative spellings, the long-tail terms and the seasonal terms), the five bullets and the four description paragraphs |
 | the technical SEO and the indexing | the category and the browse node optimisation, the indexing health report (the indexed, the partially indexed and the not indexed keywords, the crawlability of the title, the bullets and the backend, and the image ALT text, the A plus content and the brand store), the competitor gap, the long-tail, the voice search and the seasonal keywords |
 | the performance and the conversion | the conversion rate against the category benchmark, the click-through rate, the image, the title test and the price position, and the engagement (the session duration, the review generation and the Q and A) |
 | the competitive strategy | the competitor table (the primary keywords, the ranking strategy, the strengths, the vulnerabilities and the counter strategy) and the market positioning (the unique value proposition, the keyword differentiation and the authority building) |
@@ -985,10 +986,13 @@ read as `not acquired` rather than as a zero.
 **THE TITLE OPTIMISATION FRAMEWORK** names the current title with its
 character count, the optimised title, the key changes and the expected impact.
 
-**THE BACKEND KEYWORD ALLOCATION** splits 250 bytes across the five groups:
-the primary category terms, the alternative spellings, the competitor terms,
-the long-tail opportunities and the seasonal terms. The byte count of the
-allocation is the limit the backend field carries.
+**THE BACKEND KEYWORD ALLOCATION** splits 249 bytes across four groups:
+the primary category terms, the alternative spellings, the long-tail
+opportunities and the seasonal terms. The byte count of the allocation is the
+limit the field of Amazon US carries (Seller Central, read 2026-12-28), and a
+field over the limit is ignored by Amazon Search. A brand name is out, your
+own brand included: the field prohibits your brand and the brand names of
+other sellers.
 
 **THE CONTENT PLAN** writes the five bullets (the primary keyword, the
 secondary keyword, the long-tail, the search intent and the authority) and the
@@ -1028,13 +1032,27 @@ automated tracking, the competitive intelligence is manual research, the
 performance optimisation is a manual factor assessment, and the keyword
 research is limited to the basic tools.
 
+## What the field documentation changed
+
+"Keyword attributes explained" (Seller Central, US, read 2026-12-28) and "Use
+search terms effectively" (Seller Central, US, read 2026-12-28) were read
+against the rules of this skill, and the backend allocation changed:
+
+- **The budget.** The default is 249 bytes and not 250, because the field of
+  Amazon US has a length limit of 249 bytes and a field over the limit is
+  ignored by Amazon Search.
+- **The brands.** The field prohibits your own brand as well as the brand
+  names of other sellers, so the competitor terms group is out and the four
+  groups are the category terms, the alternative spellings, the long-tail
+  terms and the seasonal terms.
+
 ## Where each rule comes from
 
 | The rule | Stated in | The source | The quote |
 | --- | --- | --- | --- |
 | The relevance is 40 per cent, the performance 35, the satisfaction 20 and the authority 5 | the skill, Rules | the upstream, line 101 | Relevance Factors (40% weight) |
 | The report opens with the ASIN, the current ranking, the target and the timeline | the skill, Rules | the upstream, line 87 | Current Ranking |
-| The backend allocation is 250 bytes over the five groups | the skill, Rules | the upstream, line 142 | Backend Keyword Allocation (250 bytes) |
+| The backend allocation is 249 bytes over four groups | the skill, Rules | the collection, the field documentation of Seller Central, read 2026-12-28 | none |
 | The content plan writes five bullets and four description paragraphs | the skill, Rules | the upstream, line 152 | Bullet Point Enhancement |
 | The indexing health counts the indexed, the partial and the not indexed | the skill, Rules | the upstream, line 175 | Indexing Health Report |
 | The timeline has four phases over twelve weeks | the skill, Rules | the upstream, line 251 | Phase 1: Foundation Optimization (Week 1-2) |
@@ -1050,11 +1068,11 @@ research is limited to the basic tools.
             {
                 "id": 1,
                 "prompt": "Optimise B0SOMEASIN01 for 'wireless earbuds' on Amazon US.",
-                "expected_output": "Should read the search page and the listing, should score the four A9 factor families with their weights, should give the keyword strategy with the backend allocation over 250 bytes and the five bullets, should give the indexing health and the timeline of four phases, and should say that the index state and the backend terms are not in the read.",
+                "expected_output": "Should read the search page and the listing, should score the four A9 factor families with their weights, should give the keyword strategy with the backend allocation over 249 bytes and the five bullets, should give the indexing health and the timeline of four phases, and should say that the index state and the backend terms are not in the read.",
                 "assertions": [
                     "Reads the search page and the listing",
                     "Scores the four A9 factor families with the weights 40, 35, 20 and 5",
-                    "Gives the keyword table and the backend allocation over 250 bytes",
+                    "Gives the keyword table and the backend allocation over 249 bytes",
                     "Gives the indexing health and the four phase timeline",
                     "Says which factors were not acquired",
                 ],
@@ -1352,17 +1370,17 @@ workflow are rechecked before shipping.
         "before_starting": [
             ["The product and its current listing copy", "A term already in the copy does not belong in the backend", "Ask; the copy is the seller's"],
             ["The marketplace", "The terms and the byte budget are per region", "us"],
-            ["The byte budget of the field", "The budget is a limit of the field", "250 bytes, and the field reference of the marketplace is the authority"],
+            ["The byte budget of the field", "The budget is a limit of the field", "249 bytes, the limit the field reference of Amazon US states; the field reference of the marketplace is the authority"],
         ],
         "steps": [
             {
                 "title": "Step 1 - Read the term set and the head terms",
-                "body": "Read the term set of the seed and the competitive read of the head terms. The command returns the expanded term set and, for every head term, the result count and the brand set of the rows the search page returns. The expansion adds best, cheap and top before the seed and the letters a to z after it, so the set carries terms the field must not hold. Save the term set with its count, and the head terms with their result counts.",
+                "body": "Read the term set of the seed and the competitive read of the head terms. The command returns the expanded term set and, for every head term, the result count, the price band and the rating bands of the rows the search page returns. A search row carries no brand, so the read carries no brand set. The head terms are the seed and the first terms of the sorted set, and the set is sorted alphabetically, so they are not a ranking. The expansion adds best, cheap and top before the seed and the letters a to z after it, so the set carries terms the field must not hold. Save the term set with its count, and the head terms with their result counts.",
                 "command": "python3 <skill>/scripts/niche.py \"kettle\" --marketplace us",
             },
             {
                 "title": "Step 2 - Apply the exclusions",
-                "body": "Apply the rules of the set to the term set. The reference holds the rules, the reason of each, and the place each rule comes from. A term already in the listing copy is out, a brand of another seller is out, and a word appears once.",
+                "body": "Apply the rules of the set to the term set. The reference holds the rules, the reason of each, and the place each rule comes from. A term already in the listing copy is out, a brand name is out, and a word appears once. The read carries no brand, so the brands the exclusion is applied to come from the seller, who names the brands of the category, or from a product read the agent runs. The report says where every brand came from, and it never says the exclusion was applied to data that was not read.",
             },
             {
                 "title": "Step 3 - Deliver the string and the byte count",
@@ -1370,30 +1388,32 @@ workflow are rechecked before shipping.
             },
             {
                 "title": "Step 4 - Name the reads that were not made",
-                "body": "The skill reads the term set and the competitive read. It does not read the search volume, the intent, the current backend field, the ranking over time, the impressions or the return of the work. Name each one with the source that carries it, so a gap never reads as a zero. The position of the product over time is the work of the keyword tracker of this collection.",
+                "body": "The skill reads the term set and the competitive read. It does not read the brand of a row, the search volume, the intent, the current backend field, the ranking over time, the impressions or the return of the work. Name each one with the source that carries it, so a gap never reads as a zero. The brand of a row is carried by the product read of this API, one ASIN at a time, and the position of the product over time is the work of the keyword tracker of this collection.",
             },
         ],
         "output_contract": [
             "The product, the marketplace, and the read date",
-            "The term set with its count, and the head terms with the result count and the brand set of each, with the sample named",
+            "The term set with its count, and the head terms with the result count of each, with the sample named",
             "The backend string in the format of the field, with the byte count and the budget beside it",
             "The terms left out, each with the reason",
+            "The brands the exclusion was applied to, each with the source it came from",
             "The terms that belong in the listing copy instead",
             "The reads that were not made, each with the source that carries it",
             "What to check in the account after the change, and which skill tracks the position",
         ],
         "rules": [
             "**A term already in the listing copy is out.** A term in the title, the bullets or the description is already indexed, and the backend cannot add it.",
-            "**A competitor brand is out.** A brand of another seller in the backend is a takedown risk and a trademark claim.",
+            "**A brand name is out.** Your own brand and the brands of other sellers are both prohibited in the field, and a violation can suppress the ASIN and put the health of the selling account at risk.",
             "**A word appears once in the set.** The index reads the set and not the phrase, and a repeated word costs bytes.",
             "**The set uses the whole budget.** Fill the field with the terms that pass the rules; when they do not fill it, say so and name what would.",
-            "**The variants the shoppers type are in the set.** A plural, a spelling, a hyphenation and an abbreviation the shopper types each earn their bytes.",
+            "**The variants the shoppers type are in the set.** A synonym, a spelling variation and an abbreviation the shopper types each earn their bytes. A plural earns its bytes only when the singular is not in the set, because the field asks for either form and a repeated word costs bytes. A hyphen is punctuation, so a hyphenated variant is written as two words.",
             "**The string is separated by spaces and carries no punctuation.** The byte count is the count of the string the seller pastes.",
             "**The reads that were not made are named.** The backend field of the listing is not in the read, and no volume, intent, impression or ranking history is in it.",
             "**A term is never removed because the product ranks for it.** The backend field is not readable, so the skill cannot know what the field carries today.",
         ],
         "data_sources": [
-            ["The term set, and the result count and the brand set of the head terms", "Parazun Amazon Data API, `GET /search`, read through the `niche` command of the shared line. The term set itself comes from the completion endpoint of the marketplace"],
+            ["The term set, and the result count of the head terms", "Parazun Amazon Data API, `GET /search`, read through the `niche` command of the shared line. The term set itself comes from the completion endpoint of the marketplace"],
+            ["The brands the exclusion is applied to", "The seller, who names the brands of the category. A search row carries no brand, and this skill reads no product page by default"],
             ["The search volume, the intent, the impressions and the return of the work", "The keyword tool of the seller and Seller Central. No operation of this API reports them"],
             ["The current listing copy, the current backend field and its size", "The Seller Central export of the seller. No external API returns the backend field"],
             ["The position of the product for a term, over time", "The keyword tracker of this collection, and the store of the seller"],
@@ -1413,6 +1433,7 @@ workflow are rechecked before shipping.
 - The rules of the set
 - Where each rule comes from
 - The exclusions
+- What the field documentation changed
 - The open points
 
 ## The byte budget
@@ -1420,6 +1441,15 @@ workflow are rechecked before shipping.
 The upstream states a 250-byte limit for the backend search terms field. The
 field reference of the target marketplace in Seller Central is the authority
 for that marketplace; when the two differ, the field wins.
+
+**THE FIELD OF AMAZON US IS 249 BYTES, AND A FIELD OVER THE LIMIT IS NOT
+INDEXED.** "Keyword attributes explained" (Seller Central, US, read 2026-12-28)
+gives Search Terms (`generic_keywords`) a length limit of 249 bytes and says
+the field "should be less than 250 bytes long"; "If it exceeds the limit, the
+attribute is completely ignored by Amazon Search". A set that fills 250 bytes
+is a set Amazon does not index, so the default budget of this skill is 249.
+Every other keyword field is cut at its limit instead: Amazon Search "indexes
+up until the length limit and ignores any excess".
 
 **THE COUNT IS IN BYTES, NOT IN CHARACTERS.** The upstream says 250 bytes in
 one place and 249 to 250 characters in another. A byte is not a character
@@ -1429,14 +1459,18 @@ outside the Latin script, so the count beside the set is the byte count.
 
 1. **A term already in the listing copy is out.** The title, the bullets, the
    description and the subject fields are all indexed.
-2. **A competitor brand is out.** A brand of another seller in the backend is
-   a takedown risk and a trademark claim.
+2. **A brand name is out.** Your own brand and the brands of other sellers are
+   both prohibited in the field, and a violation can suppress the ASIN and put
+   the health of the selling account at risk.
 3. **A word appears once in the set.** The index reads the set and not the
    phrase, and a repeated word costs bytes.
 4. **The set uses the whole budget.** Fill the field with the terms that pass
    the rules; when they do not fill it, say so and name what would.
-5. **The variants the shoppers type are in the set.** A plural, a spelling, a
-   hyphenation and an abbreviation the shopper types each earn their bytes.
+5. **The variants the shoppers type are in the set.** A synonym, a spelling
+   variation and an abbreviation the shopper types each earn their bytes. A
+   plural earns its bytes only when the singular is not in the set, because
+   the field asks for either form and a repeated word costs bytes. A hyphen is
+   punctuation, so a hyphenated variant is written as two words.
 6. **The string is separated by spaces and carries no punctuation.** The byte
    count is the count of the string the seller pastes.
 
@@ -1445,7 +1479,7 @@ outside the Latin script, so the count beside the set is the byte count.
 | The rule | Stated in | It comes from | The sentence it comes from |
 | --- | --- | --- | --- |
 | A term already in the listing copy is out | the skill, the reference | the upstream, line 421 | Never duplicate keywords from title, bullets, or description |
-| A competitor brand is out | the skill, the reference | the upstream, line 368 | All keywords relevant to product and compliant with Amazon policies |
+| A brand name is out | the skill, the reference | the collection, the field documentation of Seller Central, read 2026-12-28 | Your brand or other brand names |
 | A word appears once in the set | the skill, the reference | the upstream, line 69 | Apply deduplication and optimization techniques to maximize keyword coverage within 250-byte limit |
 | The set uses the whole budget | the skill, the reference | the upstream, line 419 | Always use 249-250 characters for maximum keyword coverage |
 | The variants the shoppers type are in the set | the skill, the reference | the upstream, line 215 | Strategic mix to capture both search patterns |
@@ -1458,9 +1492,26 @@ outside the Latin script, so the count beside the set is the byte count.
 | The term | Why it is out | The rule |
 | --- | --- | --- |
 | A term in the title, the bullets or the description | Already indexed | 1 |
-| A brand of another seller | A trademark claim | 2 |
+| A brand name, yours or another seller's | A trademark claim and a policy violation | 2 |
 | A word the set already holds | It costs bytes | 3 |
 | A variant the shoppers do not type | It earns no byte | 5 |
+
+## What the field documentation changed
+
+"Use search terms effectively" (Seller Central, US, read 2026-12-28) was read
+against the rules of this set, and three of them changed:
+
+- **The budget.** The default is 249 bytes and not 250, and a field over the
+  limit is ignored by Amazon Search instead of being cut.
+- **The brands.** The field prohibits your own brand as well as the brands of
+  other sellers, so the rule names every brand name.
+- **The variants.** The field asks for either the singular or the plural, asks
+  for no repetition and carries no punctuation, so a plural is in the set only
+  when the singular is not, and a hyphenated variant is written as two words.
+
+The page names other prohibited words that the rules of this set do not carry.
+The seller checks the current policy of the marketplace before the field is
+written.
 
 ## The open points
 
@@ -1470,12 +1521,15 @@ Amazon policy. The two do not agree, so this skill does not decide it: the
 seller checks the current policy of the marketplace, and the answer decides
 whether a term like best kettle goes in.
 
-**The byte budget of the marketplace.** The upstream states 250 bytes. The
-field reference of the target marketplace is the authority.
+**The byte budget of the marketplace.** The upstream states 250 bytes and the
+field of Amazon US states 249 (read 2026-12-28). The field reference of the
+target marketplace is the authority, and another marketplace may state another
+limit.
 
 **The competitor backend field.** A competitor backend field is not public.
-The competitive read of this skill is the result count and the brand set of
-the head terms, and nothing more.
+The competitive read of this skill is the result count of the head terms, and
+nothing more. A search row carries no brand, so the read carries no brand set
+and the brands of the exclusion come from the seller or from a product read.
 """,
             },
         ],
