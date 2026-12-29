@@ -469,7 +469,7 @@ def check_count_note_readers():
     class _Reads:
         """A stand-in for the shared reads, with one head term of each state."""
 
-        def niche_read(self, api, seed, domain, market_id, region, heads):
+        def niche_read(self, api, seed, region, heads):
             return {
                 "seed": seed, "region": region, "term_count": 3,
                 "terms": ["kettle", "glass kettle", "best kettle"],
@@ -1306,11 +1306,9 @@ def check_niche_read_carries_no_brand():
                     "result_stats": {"keyword": term, "total_results": 42}}
 
     original = autocomplete.mine
-    autocomplete.mine = lambda seed, domain, market_id, timeout=15: [
-        seed, "a kettle"]
+    autocomplete.mine = lambda api, seed, region="US": [seed, "a kettle"]
     try:
-        report = reads.niche_read(_Api(), "kettle", "amazon.com",
-                                  "ATVPDKIKX0DER", "US", 3)
+        report = reads.niche_read(_Api(), "kettle", "US", 3)
     finally:
         autocomplete.mine = original
 
@@ -1321,6 +1319,65 @@ def check_niche_read_carries_no_brand():
     check("the niche read names the state of the brand set",
           "carries no brand" in (report.get("brands_note") or ""),
           str(report.get("brands_note")))
+
+
+def check_autocomplete_uses_api():
+    """The shared autocomplete read calls the API operation, not Amazon.
+
+    The expansion keeps its 30 calls (4 prefixes and 26 suffixes), passes the
+    region on every call, drops empty values, deduplicates on the lowercased
+    value and sorts alphabetically. A refusal propagates instead of reading
+    as an empty market.
+    """
+    from parazun import autocomplete
+
+    class _Api:
+        def __init__(self):
+            self.calls = []
+
+        def autocomplete(self, prefix, region="US"):
+            self.calls.append((prefix, region))
+            return {"suggestions": [
+                {"value": "Kettle", "type": "KEYWORD"},
+                {"value": "kettle", "type": "KEYWORD"},
+                {"value": "glass kettle", "type": None},
+                {"value": "", "type": "KEYWORD"},
+            ]}
+
+    api = _Api()
+    values = autocomplete.suggestions(api, "kettle", region="JP")
+    check("the autocomplete read calls the autocomplete operation of the API",
+          api.calls == [("kettle", "JP")], str(api.calls))
+    check("the autocomplete read keeps the values and drops an empty one",
+          values == ["Kettle", "kettle", "glass kettle"], str(values))
+
+    api = _Api()
+    terms = autocomplete.mine(api, "kettle", "GB")
+    check("the autocomplete expansion sends 30 calls for one seed",
+          len(api.calls) == 30, str(len(api.calls)))
+    check("the autocomplete expansion keeps the four prefixes and 26 suffixes",
+          [prefix for prefix, _region in api.calls]
+          == ["kettle", "best kettle", "cheap kettle", "top kettle"]
+          + ["kettle " + chr(ord("a") + index) for index in range(26)],
+          str([prefix for prefix, _region in api.calls][:6]))
+    check("the autocomplete expansion passes the region on every call",
+          {region for _prefix, region in api.calls} == {"GB"},
+          str({region for _prefix, region in api.calls}))
+    check("the autocomplete expansion deduplicates and sorts alphabetically",
+          terms == ["glass kettle", "Kettle"], str(terms))
+
+    class _Refusing:
+        def autocomplete(self, prefix, region="US"):
+            raise ParazunError(501, "the region is not served",
+                               reason="The region is not served.")
+
+    raised = False
+    try:
+        autocomplete.mine(_Refusing(), "kettle", "IN")
+    except ParazunError:
+        raised = True
+    check("the autocomplete expansion lets a refusal propagate",
+          raised, "the expansion swallowed the refusal")
 
 
 def main() -> int:
@@ -1354,6 +1411,21 @@ def main() -> int:
         check("the adapter passes each given parameter and no None parameter",
               argv[2:] == ["--param", "asins=B000000001", "--param", "region=US",
                            "--param", "all=1"], str(argv))
+
+        # the autocomplete operation: the path, the prefix and the region
+        fake_cli(bin_dir,
+                 json.dumps({"suggestions": [{"value": "coffee grinder", "type": "KEYWORD"}]}),
+                 "HTTP 200 |", argv_path=argv_path)
+        body = client.autocomplete("coffee", region="JP")
+        argv = json.loads(argv_path.read_text(encoding="utf-8"))
+        check("the autocomplete operation calls the autocomplete path",
+              argv[:2] == ["request", "/autocomplete"], str(argv))
+        check("the autocomplete operation sends the prefix and the region",
+              argv[2:] == ["--param", "prefix=coffee", "--param", "region=JP"],
+              str(argv))
+        check("the autocomplete operation returns the suggestions",
+              body.get("suggestions", [{}])[0].get("value") == "coffee grinder",
+              str(body))
 
         # a refusal carries its status line into the error
         fake_cli(bin_dir, json.dumps({"error": "Invalid API Key"}),
@@ -1925,6 +1997,9 @@ def main() -> int:
 
         # -- the niche read carries no brand set -------------------------
         check_niche_read_carries_no_brand()
+
+        # -- the autocomplete read goes through the API ----------------
+        check_autocomplete_uses_api()
 
         # -- the states of the shared print path -------------------------
         check_shared_print_states()

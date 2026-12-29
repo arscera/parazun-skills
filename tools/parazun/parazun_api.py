@@ -309,6 +309,9 @@ class Parazun:
     def search(self, keywords: str, region: str = "US", page: int = 1, **extra):
         return self.get("/search", keywords=keywords, region=region, page=page, **extra)
 
+    def autocomplete(self, prefix: str, region: str = "US"):
+        return self.get("/autocomplete", prefix=prefix, region=region)
+
     def product(self, asin: str, region: str = "US"):
         return self.get("/product", asin=asin, region=region)
 

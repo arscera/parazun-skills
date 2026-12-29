@@ -120,7 +120,11 @@ def _review_source(named: str | None, region: str) -> str | None:
 
 def cmd_autocomplete(args) -> int:
     market = _market(args.marketplace)
-    terms = autocomplete.mine(args.keyword, market["domain"], market["market_id"])
+    try:
+        terms = autocomplete.mine(client(), args.keyword, market["region"])
+    except ParazunError as error:
+        tables.fail(str(error))
+        return 1
     if args.limit:
         terms = terms[: args.limit]
     if args.json:
@@ -1091,8 +1095,7 @@ def cmd_niche(args) -> int:
     market = _market(args.marketplace)
     money = _money(market)
     try:
-        report = reads.niche_read(client(), args.seed, market["domain"],
-                                   market["market_id"], market["region"], args.heads)
+        report = reads.niche_read(client(), args.seed, market["region"], args.heads)
     except ParazunError as error:
         tables.fail(str(error))
         return 1

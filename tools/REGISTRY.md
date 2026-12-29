@@ -41,7 +41,7 @@ and one credential.
 | `parazun_api.py` | The adapter to the Parazun CLI, the operations, and the refusal handling |
 | `analysis.py` | The reading of each answer shape: the landscape, the reviews, the offers, the rankings |
 | `marketplaces.py` | The marketplace table: the domain, the market id, and the API region |
-| `autocomplete.py` | The Amazon completion endpoint and the expansion rules |
+| `autocomplete.py` | The autocomplete expansion over the `GET /autocomplete` operation of the API, and the expansion rules |
 | `cli.py` | The shared command line |
 | `tables.py` | The formatting helpers and the output contract |
 

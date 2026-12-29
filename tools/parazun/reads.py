@@ -154,9 +154,9 @@ def competitor_reviews(api, asins: list[str], region: str,
     return out
 
 
-def niche_read(api, seed: str, domain: str, market_id: str, region: str,
-               heads: int = 3) -> dict:
-    """The term set of a seed, and the search page of every head term.
+def niche_read(api, seed: str, region: str, heads: int = 3) -> dict:
+    """The term set of a seed, from the autocomplete read, and the search page
+    of every head term.
 
     A search row carries no brand, so this read carries no brand set: the
     brand of a row is a fact of the product read, and a read that reported an
@@ -165,10 +165,14 @@ def niche_read(api, seed: str, domain: str, market_id: str, region: str,
 
     The head terms are the seed and the first terms of the sorted set. The set
     is sorted alphabetically, so the head terms are not a ranking.
+
+    The term set comes from the autocomplete operation of the API. A refusal
+    of that read propagates, because an empty set is not a market with no
+    terms.
     """
     from . import autocomplete
 
-    terms = autocomplete.mine(seed, domain, market_id)
+    terms = autocomplete.mine(api, seed, region)
     head_terms = [seed] + [term for term in terms if term != seed][:heads]
     reads = []
     for term in head_terms:
